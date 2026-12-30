@@ -1,0 +1,421 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 204" width="600" height="204">
+<rect x="2" y="11" width="516" height="13" rx="0" fill="#fff" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="11" x2="18.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="22.4" x2="18.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="11" x2="34.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="22.4" x2="34.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="11" x2="50.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="22.4" x2="50.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="11" x2="66.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="22.4" x2="66.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="11" x2="82.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="22.4" x2="82.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="11" x2="98.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="22.4" x2="98.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="11" x2="114.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="22.4" x2="114.88" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="11" x2="131" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="22.4" x2="131" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="11" x2="147.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="22.4" x2="147.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="11" x2="163.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="22.4" x2="163.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="11" x2="179.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="22.4" x2="179.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="11" x2="195.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="22.4" x2="195.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="11" x2="211.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="22.4" x2="211.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="11" x2="227.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="22.4" x2="227.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="11" x2="243.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="22.4" x2="243.88" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="260" y1="11" x2="260" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="260" y1="22.4" x2="260" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="11" x2="276.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="22.4" x2="276.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="11" x2="292.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="22.4" x2="292.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="11" x2="308.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="22.4" x2="308.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="11" x2="324.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="22.4" x2="324.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="11" x2="340.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="22.4" x2="340.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="11" x2="356.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="22.4" x2="356.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="11" x2="372.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="22.4" x2="372.88" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="11" x2="389" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="22.4" x2="389" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="11" x2="405.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="22.4" x2="405.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="11" x2="421.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="22.4" x2="421.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="11" x2="437.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="22.4" x2="437.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="11" x2="453.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="22.4" x2="453.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="11" x2="469.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="22.4" x2="469.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="11" x2="485.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="22.4" x2="485.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="11" x2="501.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="22.4" x2="501.88" y2="24" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="260" y="20" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">-</text>
+<text xml:space="preserve" x="10.06" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">63</text>
+<text xml:space="preserve" x="509.94" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">32</text>
+<rect x="2" y="44" width="258" height="13" rx="0" fill="#ffe1e1" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="44" x2="18.12" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="55.4" x2="18.12" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="44" x2="34.25" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="55.4" x2="34.25" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="44" x2="50.38" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="55.4" x2="50.38" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="44" x2="66.5" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="55.4" x2="66.5" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="44" x2="82.62" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="55.4" x2="82.62" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="44" x2="98.75" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="55.4" x2="98.75" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="44" x2="114.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="55.4" x2="114.88" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="44" x2="131" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="55.4" x2="131" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="44" x2="147.12" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="55.4" x2="147.12" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="44" x2="163.25" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="55.4" x2="163.25" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="44" x2="179.38" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="55.4" x2="179.38" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="44" x2="195.5" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="55.4" x2="195.5" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="44" x2="211.62" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="55.4" x2="211.62" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="44" x2="227.75" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="55.4" x2="227.75" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="44" x2="243.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="55.4" x2="243.88" y2="57" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="131" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">triangle count</text>
+<text xml:space="preserve" x="10.06" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">31</text>
+<text xml:space="preserve" x="251.94" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">16</text>
+<rect x="260" y="44" width="258" height="13" rx="0" fill="#dffffb" stroke="#222" stroke-width="0.9"/>
+<line x1="276.12" y1="44" x2="276.12" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="55.4" x2="276.12" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="44" x2="292.25" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="55.4" x2="292.25" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="44" x2="308.38" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="55.4" x2="308.38" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="44" x2="324.5" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="55.4" x2="324.5" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="44" x2="340.62" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="55.4" x2="340.62" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="44" x2="356.75" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="55.4" x2="356.75" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="44" x2="372.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="55.4" x2="372.88" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="44" x2="389" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="55.4" x2="389" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="44" x2="405.12" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="55.4" x2="405.12" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="44" x2="421.25" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="55.4" x2="421.25" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="44" x2="437.38" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="55.4" x2="437.38" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="44" x2="453.5" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="55.4" x2="453.5" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="44" x2="469.62" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="55.4" x2="469.62" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="44" x2="485.75" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="55.4" x2="485.75" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="44" x2="501.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="55.4" x2="501.88" y2="57" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="389" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">vertex count (up to 256)</text>
+<text xml:space="preserve" x="268.06" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">15</text>
+<text xml:space="preserve" x="509.94" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">0</text>
+<text xml:space="preserve" x="260" y="65" font-family="Roboto, sans-serif" font-size="6.2" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">mesh header</text>
+<rect x="2" y="77" width="129" height="13" rx="0" fill="#fff" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="77" x2="18.12" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="88.4" x2="18.12" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="77" x2="34.25" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="88.4" x2="34.25" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="77" x2="50.38" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="88.4" x2="50.38" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="77" x2="66.5" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="88.4" x2="66.5" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="77" x2="82.62" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="88.4" x2="82.62" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="77" x2="98.75" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="88.4" x2="98.75" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="77" x2="114.88" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="88.4" x2="114.88" y2="90" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="66.5" y="86" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">-</text>
+<text xml:space="preserve" x="10.06" y="74.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">63</text>
+<text xml:space="preserve" x="122.94" y="74.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">56</text>
+<rect x="131" y="77" width="129" height="13" rx="0" fill="#ffefd0" stroke="#222" stroke-width="0.9"/>
+<line x1="147.12" y1="77" x2="147.12" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="88.4" x2="147.12" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="77" x2="163.25" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="88.4" x2="163.25" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="77" x2="179.38" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="88.4" x2="179.38" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="77" x2="195.5" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="88.4" x2="195.5" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="77" x2="211.62" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="88.4" x2="211.62" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="77" x2="227.75" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="88.4" x2="227.75" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="77" x2="243.88" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="88.4" x2="243.88" y2="90" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="195.5" y="86" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">a</text>
+<text xml:space="preserve" x="139.06" y="74.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">55</text>
+<text xml:space="preserve" x="251.94" y="74.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">48</text>
+<rect x="260" y="77" width="258" height="13" rx="0" fill="#e4e8ff" stroke="#222" stroke-width="0.9"/>
+<line x1="276.12" y1="77" x2="276.12" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="88.4" x2="276.12" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="77" x2="292.25" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="88.4" x2="292.25" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="77" x2="308.38" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="88.4" x2="308.38" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="77" x2="324.5" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="88.4" x2="324.5" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="77" x2="340.62" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="88.4" x2="340.62" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="77" x2="356.75" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="88.4" x2="356.75" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="77" x2="372.88" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="88.4" x2="372.88" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="77" x2="389" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="88.4" x2="389" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="77" x2="405.12" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="88.4" x2="405.12" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="77" x2="421.25" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="88.4" x2="421.25" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="77" x2="437.38" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="88.4" x2="437.38" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="77" x2="453.5" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="88.4" x2="453.5" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="77" x2="469.62" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="88.4" x2="469.62" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="77" x2="485.75" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="88.4" x2="485.75" y2="90" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="77" x2="501.88" y2="78.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="88.4" x2="501.88" y2="90" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="389" y="86" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">z</text>
+<text xml:space="preserve" x="268.06" y="74.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">47</text>
+<text xml:space="preserve" x="509.94" y="74.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">32</text>
+<rect x="2" y="110" width="258" height="13" rx="0" fill="#e0ffe0" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="110" x2="18.12" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="121.4" x2="18.12" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="110" x2="34.25" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="121.4" x2="34.25" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="110" x2="50.38" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="121.4" x2="50.38" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="110" x2="66.5" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="121.4" x2="66.5" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="110" x2="82.62" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="121.4" x2="82.62" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="110" x2="98.75" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="121.4" x2="98.75" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="110" x2="114.88" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="121.4" x2="114.88" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="110" x2="131" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="121.4" x2="131" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="110" x2="147.12" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="121.4" x2="147.12" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="110" x2="163.25" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="121.4" x2="163.25" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="110" x2="179.38" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="121.4" x2="179.38" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="110" x2="195.5" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="121.4" x2="195.5" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="110" x2="211.62" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="121.4" x2="211.62" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="110" x2="227.75" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="121.4" x2="227.75" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="110" x2="243.88" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="121.4" x2="243.88" y2="123" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="131" y="119" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">y</text>
+<text xml:space="preserve" x="10.06" y="107.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">31</text>
+<text xml:space="preserve" x="251.94" y="107.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">16</text>
+<rect x="260" y="110" width="258" height="13" rx="0" fill="#ffe1e1" stroke="#222" stroke-width="0.9"/>
+<line x1="276.12" y1="110" x2="276.12" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="121.4" x2="276.12" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="110" x2="292.25" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="121.4" x2="292.25" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="110" x2="308.38" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="121.4" x2="308.38" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="110" x2="324.5" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="121.4" x2="324.5" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="110" x2="340.62" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="121.4" x2="340.62" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="110" x2="356.75" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="121.4" x2="356.75" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="110" x2="372.88" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="121.4" x2="372.88" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="110" x2="389" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="121.4" x2="389" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="110" x2="405.12" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="121.4" x2="405.12" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="110" x2="421.25" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="121.4" x2="421.25" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="110" x2="437.38" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="121.4" x2="437.38" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="110" x2="453.5" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="121.4" x2="453.5" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="110" x2="469.62" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="121.4" x2="469.62" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="110" x2="485.75" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="121.4" x2="485.75" y2="123" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="110" x2="501.88" y2="111.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="121.4" x2="501.88" y2="123" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="389" y="119" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">x</text>
+<text xml:space="preserve" x="268.06" y="107.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">15</text>
+<text xml:space="preserve" x="509.94" y="107.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">0</text>
+<text xml:space="preserve" x="260" y="131" font-family="Roboto, sans-serif" font-size="6.2" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">vertex: signed 16-bit position; a = brightness or opacity</text>
+<rect x="2" y="143" width="32.25" height="13" rx="0" fill="#fff" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="143" x2="18.12" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="154.4" x2="18.12" y2="156" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="18.12" y="152" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">-</text>
+<text xml:space="preserve" x="10.06" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">63</text>
+<text xml:space="preserve" x="26.19" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">62</text>
+<rect x="34.25" y="143" width="161.25" height="13" rx="0" fill="#e4e8ff" stroke="#222" stroke-width="0.9"/>
+<line x1="50.38" y1="143" x2="50.38" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="154.4" x2="50.38" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="143" x2="66.5" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="154.4" x2="66.5" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="143" x2="82.62" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="154.4" x2="82.62" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="143" x2="98.75" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="154.4" x2="98.75" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="143" x2="114.88" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="154.4" x2="114.88" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="143" x2="131" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="154.4" x2="131" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="143" x2="147.12" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="154.4" x2="147.12" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="143" x2="163.25" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="154.4" x2="163.25" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="143" x2="179.38" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="154.4" x2="179.38" y2="156" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="114.88" y="152" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">nz</text>
+<text xml:space="preserve" x="42.31" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">61</text>
+<text xml:space="preserve" x="187.44" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">52</text>
+<rect x="195.5" y="143" width="161.25" height="13" rx="0" fill="#e0ffe0" stroke="#222" stroke-width="0.9"/>
+<line x1="211.62" y1="143" x2="211.62" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="154.4" x2="211.62" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="143" x2="227.75" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="154.4" x2="227.75" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="143" x2="243.88" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="154.4" x2="243.88" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="260" y1="143" x2="260" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="260" y1="154.4" x2="260" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="143" x2="276.12" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="154.4" x2="276.12" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="143" x2="292.25" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="154.4" x2="292.25" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="143" x2="308.38" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="154.4" x2="308.38" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="143" x2="324.5" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="154.4" x2="324.5" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="143" x2="340.62" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="154.4" x2="340.62" y2="156" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="276.12" y="152" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">ny</text>
+<text xml:space="preserve" x="203.56" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">51</text>
+<text xml:space="preserve" x="348.69" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">42</text>
+<rect x="356.75" y="143" width="161.25" height="13" rx="0" fill="#ffe1e1" stroke="#222" stroke-width="0.9"/>
+<line x1="372.88" y1="143" x2="372.88" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="154.4" x2="372.88" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="143" x2="389" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="154.4" x2="389" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="143" x2="405.12" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="154.4" x2="405.12" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="143" x2="421.25" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="154.4" x2="421.25" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="143" x2="437.38" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="154.4" x2="437.38" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="143" x2="453.5" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="154.4" x2="453.5" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="143" x2="469.62" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="154.4" x2="469.62" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="143" x2="485.75" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="154.4" x2="485.75" y2="156" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="143" x2="501.88" y2="144.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="154.4" x2="501.88" y2="156" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="437.38" y="152" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">nx</text>
+<text xml:space="preserve" x="364.81" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">41</text>
+<text xml:space="preserve" x="509.94" y="140.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">32</text>
+<rect x="2" y="176" width="129" height="13" rx="0" fill="#ffefd0" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="176" x2="18.12" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="187.4" x2="18.12" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="176" x2="34.25" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="187.4" x2="34.25" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="176" x2="50.38" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="187.4" x2="50.38" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="176" x2="66.5" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="187.4" x2="66.5" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="176" x2="82.62" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="187.4" x2="82.62" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="176" x2="98.75" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="187.4" x2="98.75" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="176" x2="114.88" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="187.4" x2="114.88" y2="189" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="66.5" y="185" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">material</text>
+<text xml:space="preserve" x="10.06" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">31</text>
+<text xml:space="preserve" x="122.94" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">24</text>
+<rect x="131" y="176" width="129" height="13" rx="0" fill="#dffffb" stroke="#222" stroke-width="0.9"/>
+<line x1="147.12" y1="176" x2="147.12" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="187.4" x2="147.12" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="176" x2="163.25" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="187.4" x2="163.25" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="176" x2="179.38" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="187.4" x2="179.38" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="176" x2="195.5" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="187.4" x2="195.5" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="176" x2="211.62" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="187.4" x2="211.62" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="176" x2="227.75" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="187.4" x2="227.75" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="176" x2="243.88" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="187.4" x2="243.88" y2="189" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="195.5" y="185" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">i2</text>
+<text xml:space="preserve" x="139.06" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">23</text>
+<text xml:space="preserve" x="251.94" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">16</text>
+<rect x="260" y="176" width="129" height="13" rx="0" fill="#dffffb" stroke="#222" stroke-width="0.9"/>
+<line x1="276.12" y1="176" x2="276.12" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="187.4" x2="276.12" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="176" x2="292.25" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="187.4" x2="292.25" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="176" x2="308.38" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="187.4" x2="308.38" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="176" x2="324.5" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="187.4" x2="324.5" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="176" x2="340.62" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="187.4" x2="340.62" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="176" x2="356.75" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="187.4" x2="356.75" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="176" x2="372.88" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="187.4" x2="372.88" y2="189" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="324.5" y="185" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">i1</text>
+<text xml:space="preserve" x="268.06" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">15</text>
+<text xml:space="preserve" x="380.94" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">8</text>
+<rect x="389" y="176" width="129" height="13" rx="0" fill="#dffffb" stroke="#222" stroke-width="0.9"/>
+<line x1="405.12" y1="176" x2="405.12" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="187.4" x2="405.12" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="176" x2="421.25" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="187.4" x2="421.25" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="176" x2="437.38" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="187.4" x2="437.38" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="176" x2="453.5" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="187.4" x2="453.5" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="176" x2="469.62" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="187.4" x2="469.62" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="176" x2="485.75" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="187.4" x2="485.75" y2="189" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="176" x2="501.88" y2="177.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="187.4" x2="501.88" y2="189" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="453.5" y="185" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">i0</text>
+<text xml:space="preserve" x="397.06" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">7</text>
+<text xml:space="preserve" x="509.94" y="173.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">0</text>
+<text xml:space="preserve" x="260" y="197" font-family="Roboto, sans-serif" font-size="6.2" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">triangle: normal with 256 = 1.0, material number, three vertex numbers</text>
+</svg>

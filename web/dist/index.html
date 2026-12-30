@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunskiff</title>
+<meta name="claude:search" content="Sunskiff is a playable anti-gravity racing game: three laps against five rivals through a coastal city at golden hour, drawn with flat-shaded polygons. Play with keyboard, gamepad or touch. It runs the same C game code and graphics model as the FPGA console it was written for.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--bg:#2a1c3a;--ink:#fff3e2;--dim:#d5b9c4;--sun:#ffb060;--mint:#8cf5d0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(#1f3f66,#7d6a86 38%,#e9967a 64%,#3b2850 64.2%,#2a1c3a);background-attachment:fixed;color:var(--ink);font:16px/1.5 "Chakra Petch",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;touch-action:none;user-select:none;-webkit-user-select:none}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;1,700&display=swap">
+</head>
+<body>
+<style>
+main{max-width:1100px;margin:auto;padding:12px 16px 32px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:10px}
+h1{font-size:34px;line-height:1.05;font-style:italic;margin:0}
+header p{margin:0}
+.screen{position:relative;width:min(100%,calc((100vh - 170px)*4/3));min-width:min(100%,320px);margin:auto;background:#14102a;border-radius:6px;overflow:hidden}
+canvas{display:block;width:100%;aspect-ratio:4/3;outline:0}
+#msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:#1c1430e0;font-size:20px;border:0;width:100%;cursor:pointer}
+#msg[hidden]{display:none}
+.keys{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin:14px 0 0;padding:0;list-style:none}
+kbd{font:inherit;background:var(--ink);color:#2a1c3a;border-radius:4px;padding:1px 8px;margin-right:4px}
+.touch{display:none;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;margin-top:12px}
+.touch button{min-height:64px;border:0;border-radius:8px;background:#5b3a6e}
+.touch .go{background:#e4573d}.touch .tb{background:#2f7f6b}
+@media (pointer:coarse){.touch{display:grid}.keys{display:none}}
+.note{color:var(--dim);max-width:68ch;margin:16px auto 0;text-align:center;font-size:15px}
+</style>
+<main>
+<header><h1>Sunskiff</h1><p>Three laps of Cala Sorrel, five rivals ahead of you.</p></header>
+<div class="screen"><canvas id="view" width="640" height="480" tabindex="0" aria-label="Game picture"></canvas><button id="msg">Loading…</button></div>
+<ul class="keys">
+<li><kbd>← →</kbd>steer</li><li><kbd>↑</kbd>thrust</li><li><kbd>Space</kbd>turbo</li><li><kbd>Q</kbd><kbd>E</kbd>air brakes for tight bends</li><li><kbd>Enter</kbd>start</li><li>or a gamepad</li>
+</ul>
+<div class="touch" aria-label="Touch controls">
+<button data-b="32">Left</button><button data-b="16">Right</button><button data-b="2048" class="tb">Turbo</button><button data-b="8" class="go">Thrust</button>
+<button data-b="2">Brake left</button><button data-b="1">Brake right</button><button data-b="256" style="grid-column:span 2">Start</button>
+</div>
+<p class="note">Fly over the mint rhombs to charge the turbo. This page runs the game's own C code with the reference model of its graphics chip, so the picture is the one the FPGA design produces.</p>
+</main>
+<script src="game_data.js"></script>
+<script>
+{
+  const $ = (s) => document.querySelector(s), view = $('#view'), msg = $('#msg');
+  const KEYS = { ArrowLeft: 32, KeyA: 32, ArrowRight: 16, KeyD: 16, ArrowUp: 8, KeyW: 8, ArrowDown: 64, KeyS: 64, Space: 2048, ShiftLeft: 2048, KeyQ: 2, KeyE: 1, Enter: 256 };
+  let keys = 0, touch = 0, playing = false;
+  const bytes = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+
+  addEventListener('keydown', (e) => { const b = KEYS[e.code]; if (b && playing) { keys |= b; e.preventDefault(); } });
+  addEventListener('keyup', (e) => { const b = KEYS[e.code]; if (b) keys &= ~b; });
+  addEventListener('blur', () => { keys = touch = 0; });
+  for (const b of document.querySelectorAll('.touch button')) {
+    const bit = +b.dataset.b;
+    b.addEventListener('pointerdown', (e) => { e.preventDefault(); b.setPointerCapture(e.pointerId); touch |= bit; });
+    for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) b.addEventListener(n, () => { touch &= ~bit; });
+    b.addEventListener('contextmenu', (e) => e.preventDefault());
+  }
+  const pads = () => {
+    let r = 0;
+    for (const p of navigator.getGamepads?.() ?? []) {
+      if (!p) continue;
+      const on = (i) => p.buttons[i]?.pressed, x = p.axes[0] ?? 0;
+      if (on(14) || x < -0.35) r |= 32;
+      if (on(15) || x > 0.35) r |= 16;
+      if (on(0) || on(7)) r |= 8;
+      if (on(1) || on(2)) r |= 2048;
+      if (on(4)) r |= 2;
+      if (on(5)) r |= 1;
+      if (on(9)) r |= 256;
+    }
+    return r;
+  };
+
+  const boot = async () => {
+    const { instance } = await WebAssembly.instantiate(bytes(GAME_WASM), {});
+    const x = instance.exports, ctx = view.getContext('2d'), image = ctx.createImageData(640, 480);
+    new Uint8Array(x.memory.buffer).set(bytes(GAME_ASSETS), x.web_memory());
+    x.web_init();
+    const step = (pad) => {
+      const p = x.web_frame(pad);
+      image.data.set(new Uint8ClampedArray(x.memory.buffer, p, image.data.length));
+      ctx.putImageData(image, 0, 0);
+    };
+    step(4096);
+    msg.textContent = 'Click to play, then press Enter to race';
+    if (matchMedia('(pointer:coarse)').matches) msg.textContent = 'Tap to play, then press Start';
+    msg.onclick = () => { msg.hidden = true; playing = true; view.focus({ preventScroll: true }); };
+    let due = 0;
+    const loop = (now) => {                       // the game advances 30 pictures per second
+      requestAnimationFrame(loop);
+      if (!playing || now < due - 2) return;
+      due = Math.max(due + 1000 / 30, now - 40);
+      step(4096 | keys | touch | pads());
+    };
+    requestAnimationFrame(loop);
+  };
+  boot().catch((e) => { msg.textContent = 'The game could not start: ' + e.message; });
+}
+</script>
+</body>
+</html>

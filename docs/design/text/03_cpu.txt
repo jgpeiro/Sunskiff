@@ -1,0 +1,36 @@
+# Processor {#cpu}
+
+The processor runs the whole game but touches no pixel and only few vertices. Its work per picture is the physics of six ships, the choice of what is visible, about 200 matrices, and the display. This chapter describes how PicoRV32 is connected.
+
+## The subsystem
+
+`cpu_subsystem.v` joins three parts ({F:cpu}): the unchanged PicoRV32 core, the firmware memory and the adapter that comes with the core and turns its memory interface into an AXI4-Lite master.
+
+::fig cpu | The processor with its tightly coupled memory
+
+::table cpu-conf [32 14 54] | Configuration of the core
+Parameter | Value | Reason
+`ENABLE_FAST_MUL` | 1 | fixed-point products are everywhere; the multiplier uses DSP blocks
+`ENABLE_DIV` | 1 | divisions in vector normalisation and in the sky gradient
+`BARREL_SHIFTER` | 1 | shifts after every fixed-point product
+`ENABLE_COUNTERS` | 0 | the system registers have a clock counter
+`CATCH_MISALIGN`, `CATCH_ILLINSN` | 1 | errors stop the core and raise `trap`, which the test bench reports
+`STACKADDR` | `0x2_0000` | top of the firmware memory
+
+The core has no cache. Instead, all code and data live in the firmware memory, and the bus is only used for registers and for the light trails.
+
+## Memory timing
+
+PicoRV32 announces the address of its next access one clock early on its look-ahead interface. The firmware memory is addressed by that signal, so the data is there in the same clock in which the core raises `mem_valid`: there are no wait states ({F:t_boot}). Simple instructions take three clocks, as the loop that clears `.bss` shows.
+
+::fig t_boot | Start-up code: the loop that clears `.bss` (RTL simulation, clocks since power-up)
+
+A write to a register goes through the adapter and the interconnect and takes one clock more ({F:t_fifo}). In the clock in which the interconnect accepts the word it is pushed into the command FIFO; one clock later the decoder of the GPU can see it.
+
+::fig t_fifo | One word for the GPU: from the store instruction to the command decoder (RTL simulation)
+
+::note The game sends about 3 600 command words per picture, 5 200 at most. The decoder takes them faster than the processor writes them, except while a draw is in progress; then up to 1 024 words wait in the FIFO, and after that the processor waits.
+
+## The bridge to the external memory
+
+`axil_to_axi.v` turns every 32-bit access into a burst of one beat on the matching half of the 64-bit bus. This is slow for large transfers, but the only customer is the light trails of the ships ({S:trails}): 220 words per visible rival and picture.

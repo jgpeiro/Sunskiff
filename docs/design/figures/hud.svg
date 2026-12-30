@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 246" width="600" height="246">
+<rect x="6" y="4" width="317.44" height="238.07999999999998" fill="#f4f0f5" stroke="#555"/>
+<rect x="19.89" y="9.95" width="87.3" height="14.88" rx="0" fill="#e2dcf0" stroke="#8f7bbd" stroke-width="0.8"/>
+<circle cx="63.54" cy="17.39" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="63.54" y="20.19" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<rect x="19.89" y="29.79" width="36.7" height="55.55" rx="0" fill="#e2dcf0" stroke="#8f7bbd" stroke-width="0.8"/>
+<circle cx="38.24" cy="57.57" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="38.24" y="60.37" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<rect x="124.05" y="9.95" width="85.31" height="33.73" rx="0" fill="#e2dcf0" stroke="#8f7bbd" stroke-width="0.8"/>
+<circle cx="166.7" cy="26.82" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="166.7" y="29.62" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<rect x="256.48" y="8.96" width="54.56" height="55.55" rx="0" fill="#e2dcf0" stroke="#8f7bbd" stroke-width="0.8"/>
+<circle cx="283.76" cy="36.74" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="283.76" y="39.54" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<rect x="23.86" y="190.5" width="60.51" height="41.66" rx="0" fill="#e2dcf0" stroke="#8f7bbd" stroke-width="0.8"/>
+<circle cx="54.11" cy="211.33" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="54.11" y="214.13" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<rect x="276.82" y="177.6" width="43.65" height="57.54" rx="0" fill="#e2dcf0" stroke="#8f7bbd" stroke-width="0.8"/>
+<circle cx="298.64" cy="206.37" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="298.64" y="209.17" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<circle cx="348" cy="19" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="348" y="21.8" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text xml:space="preserve" x="362" y="22" font-family="Roboto, sans-serif" font-size="8" fill="#333333" text-anchor="start" font-weight="700">Laps</text>
+<text xml:space="preserve" x="362" y="33" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="start" font-weight="400">three bars; the current one empties towards the line</text>
+<circle cx="348" cy="55" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="348" y="57.8" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text xml:space="preserve" x="362" y="58" font-family="Roboto, sans-serif" font-size="8" fill="#333333" text-anchor="start" font-weight="700">Standings ladder</text>
+<text xml:space="preserve" x="362" y="69" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="start" font-weight="400">all six ships in order, in team colours</text>
+<circle cx="348" cy="91" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="348" y="93.8" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text xml:space="preserve" x="362" y="94" font-family="Roboto, sans-serif" font-size="8" fill="#333333" text-anchor="start" font-weight="700">Race clock and best lap</text>
+<text xml:space="preserve" x="362" y="105" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="start" font-weight="400">m:ss.cc, from pictures of 1/30 s</text>
+<circle cx="348" cy="127" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="348" y="129.8" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text xml:space="preserve" x="362" y="130" font-family="Roboto, sans-serif" font-size="8" fill="#333333" text-anchor="start" font-weight="700">Circuit map</text>
+<text xml:space="preserve" x="362" y="141" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="start" font-weight="400">mesh with 60 segments, a marker per ship</text>
+<circle cx="348" cy="163" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="348" y="165.8" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text xml:space="preserve" x="362" y="166" font-family="Roboto, sans-serif" font-size="8" fill="#333333" text-anchor="start" font-weight="700">Place</text>
+<text xml:space="preserve" x="362" y="177" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="start" font-weight="400">large figure, amber when first</text>
+<circle cx="348" cy="199" r="7" fill="#8f7bbd"/>
+<text xml:space="preserve" x="348" y="201.8" font-family="Roboto, sans-serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<text xml:space="preserve" x="362" y="202" font-family="Roboto, sans-serif" font-size="8" fill="#333333" text-anchor="start" font-weight="700">Speed fan and turbo charge</text>
+<text xml:space="preserve" x="362" y="213" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="start" font-weight="400">20 blades recoloured through their materials; the figure is m/s x 5</text>
+</svg>

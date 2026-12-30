@@ -1,0 +1,82 @@
+# Tile Units {#tiles}
+
+END starts the tile half. It draws the 300 tiles from left to right and from top to bottom.
+
+## Raster unit {#raster}
+
+`gpu_raster.v` contains three state machines that work in parallel ({F:raster}).
+
+::fig raster | Raster unit: tile machine, loader and walker
+
+The **loader** follows the list of the tile. It reads the triangle record, limits the bounding box to the tile and computes the edge and plane values at the first sample. A bounding box often touches tiles that the triangle itself misses; if one edge is negative even at its best corner, the triangle is skipped. The record of the next list entry is read meanwhile.
+
+The **walker** scans the triangle in rows of blocks. A block is four neighbouring samples; twelve comparisons per clock tell which of them are covered. {F:walker} shows the order for one triangle.
+
+::fig walker | The walking rules, applied to one triangle in one tile
+
+Jumping over empty blocks was the most effective optimisation of the project: in the first version half of all clocks of the tile half went into empty blocks to the left of the triangles.
+
+::fig t_raster | A triangle on the right side of a tile: blocks 0 and 8 are left by jumps of 8, two blocks in row 10 have covered samples (RTL simulation, clocks modulo 10 000)
+
+## Sky {#sky}
+
+A tile is not cleared with one colour but with the sky. `gpu_sky.v` computes a level for every block and looks it up in a table of 64 colours ({F:sky}). The level is a tilted plane over the screen, given by the camera, so the horizon pitches and rolls with the view. Clearing takes 1 027 clocks per tile.
+
+::fig sky | Sky: a level that follows the camera and a table of 64 colours, here with the colours of the game
+
+Below the horizon the same table paints the sea. Clouds, the sun, the ringed moon, islands and the skyline are meshes without fog and without depth test that are drawn first.
+
+## Pixel pipeline {#pixel}
+
+`gpu_pixel.v` processes one block per clock in seven stages ({F:pixel}).
+
+::fig pixel | Pixel pipeline with its four lanes and the tile memory
+
+A block may not enter while the same word of the tile memory is still in the pipeline, because the older value would be read. The comparison with the seven addresses costs little, and it rarely stops anything: blocks of one triangle always have different addresses.
+
+::fig t_pixel | Blocks on their way through the seven stages (RTL simulation)
+
+### Blending
+
+::fig blend | The three blend modes; `o` is the opacity after fog and vertex value
+
+### Fog
+
+Fog makes distant objects fade into the colour of the horizon. The visible part of the own colour is `zi x fogK / 2^24`, limited to the range fogmin .. 1. Because `zi` is the reciprocal of the distance, this needs one multiplication and gives a natural curve: full colour up to a distance, then falling with 1 / z ({F:fog}).
+
+::fig fog | Visible part of the own colour over the distance
+
+## Tile banks {#banks}
+
+There are two banks of tile memory, each with 64 x 64 samples of 24-bit depth and 24-bit colour. While one is drawn, the other is written out ({F:banks}).
+
+::fig banks | The first eight tiles of a picture: the banks take turns (RTL simulation)
+
+A bank belongs to the resolve unit from the moment it is handed over until its last row has been read. The multiplexer of the read address follows this ownership and not the bank that is drawn. An early version did it the other way round, and tiles with few triangles showed parts of their neighbours.
+
+::html <div class="brk"></div>
+
+## Resolve unit {#resolve}
+
+`gpu_resolve.v` averages 2 x 2 samples per pixel, adds a small pattern and reduces the colour to 16 bits ({F:resolve}).
+
+::fig resolve | Resolve unit: filter, dither and burst writes
+
+::fig t_resolve | The start of a tile: row 0 is read while nothing is sent, then reading and writing overlap (RTL simulation)
+
+::fig antialias [images/antialias.png] | A detail of the same picture with one sample per pixel (left) and with four (right), enlarged six times
+
+## Speed {#speed}
+
+::fig clocks_chart | Clocks per picture on the complete console during demo, countdown and race (simulation, every tenth picture)
+
+{F:clocks_chart} compares the work with the budget of two VGA frames. {F:triangles} shows the load over a complete race: the peaks are the same places in every lap, where the camera looks along the crossing with its many buildings.
+
+::fig triangles | Triangles and list entries over a race of three laps (C model)
+
+::table load [40 20 20 20] | Load per picture over 2 700 pictures
+Quantity | Mean | Maximum | Capacity
+triangles sent to the GPU | 10 975 | 17 714 | -
+triangles stored after rejection and clipping | 4 314 | 7 456 | 8 192
+tile list entries | 10 785 | 16 557 | 32 768
+samples inside triangles, per sample of the screen | 2.1 | 3.1 | -

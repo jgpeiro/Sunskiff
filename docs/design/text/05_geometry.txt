@@ -1,0 +1,79 @@
+# Geometry Units {#geometry}
+
+The geometry half of the GPU works while the processor sends commands. It turns meshes into lit, clipped screen triangles and sorts them into tiles.
+
+## Command decoder {#cmd}
+
+`gpu_cmd.v` holds a FIFO of 1 024 words and a decoder with two states ({F:cmd_states}). It also holds the drawing state: matrix, translation, light, sky and fog. The words of MATRIX and LIGHT are shifted into their registers as they arrive.
+
+::fig cmd_states | Command decoder: a new packet starts only when the old state is no longer in use
+
+The state registers are not copied for the units behind. A packet that changes them therefore has to wait until the previous draw has left the primitive unit. Setup and binner work on complete triangles and may still be busy; only BEGIN and END wait for them.
+
+## Mesh fetch {#fetch}
+
+`gpu_mesh_fetch.v` reads a mesh with bursts of up to 16 beats ({F:fetch}). The size of the mesh is only known when the header arrives, so the first burst is requested blindly; words beyond the end of the mesh are dropped. Bursts end at multiples of 128 bytes and therefore never cross a 4 KB boundary, which AXI4 forbids.
+
+::fig fetch | Mesh fetch: request side, receive side and the FIFO in front of the vertex and primitive units
+
+::fig t_fetch | The first draw call of a picture: DRAW pulse, address, header (hdr) and the first vertices (RTL simulation)
+
+## Vertex unit {#vertex}
+
+`gpu_vertex.v` transforms, classifies and projects one vertex after the other ({F:vertex}). Three multipliers take one matrix column per clock. The result is classified against five planes: the near plane and four planes at twice the field of view of 90 degrees. Only vertices inside all five are projected here; for the others the clipper decides what is needed.
+
+::fig vertex | Vertex unit: two stages that overlap, and the word stored per vertex
+
+`gpu_project.v` runs three dividers side by side: x and y on the screen, and the depth 2^34 / z. The depth needs 24 quotient bits and sets the pace. {F:t_vertex} shows two vertices: the second one is already multiplied while the first one is divided, so a new vertex is finished every 28 clocks.
+
+::fig t_vertex | Two vertices in the vertex unit (RTL simulation); oc: outcode
+
+### The divider
+
+All divisions of the GPU use `gpu_div.v` ({F:divider}), a restoring divider with one quotient bit per clock. When a quotient does not fit it saturates instead of wrapping, which keeps very thin triangles harmless.
+
+::fig divider | Sequential divider
+
+## Primitive unit {#primitive}
+
+`gpu_primitive.v` reads the three vertices of a triangle in three clocks and computes the lighting at the same time ({F:primitive}). A triangle whose vertices are all outside the same plane is dropped at once. A triangle that crosses a plane goes through the clipper. All others are sent on after six clocks.
+
+::fig primitive | Primitive unit: the short path for normal triangles and the clipper
+
+The light model has two parts, both coloured: ambient light from everywhere and the low sun. The game uses a violet ambient light and a warm sun, so faces in the shade turn violet. Faces that look away from the sun get darker the more they turn away, which keeps the facets of a shaded side apart.
+
+### Clipping
+
+::fig clipping | Clipping at the near plane, and the guard band that makes most clipping unnecessary
+
+Clipping at the near plane is unavoidable: points behind the camera have no place on the screen. At the sides the raster unit can simply skip samples outside the screen, as long as the coordinates fit into 16 bits. The guard band is therefore twice as wide as a view of 90 degrees, and few triangles cross it ({F:clipping}).
+
+The clipper follows Sutherland and Hodgman: the polygon is cut by one plane after the other, always from the inside point to the outside point, so that two triangles with a common edge get exactly the same cut point. A triangle can grow to eight corners; it leaves the unit as a fan of up to six triangles.
+
+## Setup unit {#setup}
+
+`gpu_setup.v` converts a triangle into numbers that the tile half can add up ({F:setup}). Three edge functions tell on which side of an edge a sample lies; two planes give the depth and the vertex value at every sample.
+
+::fig setup | Setup unit: states, equations and the triangle record
+
+Back faces, triangles without area and triangles between sample centres are dropped after four clocks. A two-sided triangle seen from behind gets its vertices 1 and 2 swapped. The fill rule subtracts one from an edge unless it is a left or upper edge, so a sample on a common edge belongs to exactly one of the two triangles.
+
+::fig t_setup | Primitive unit, setup unit and binner with two triangles that are kept: one every 51 clocks (RTL simulation)
+
+{F:t_setup} shows why the setup unit limits the geometry half: 34 of its 50 clocks belong to the dividers of the gradients. The edge equations are computed beside them, and the primitive unit already holds the next triangle.
+
+## Binner {#binner}
+
+`gpu_binner.v` stores the triangle record and appends its number to the list of every tile that its bounding box touches ({F:binner}). The lists keep the drawing order, which the blended triangles need.
+
+::fig binner | Tile lists: a linked list per tile in one shared memory
+
+- `used` is a register with one bit per tile, so all lists are emptied in one clock at BEGIN
+- the end of a list is recognised by its tail pointer; the last `next` entry never has to be written
+- a triangle that does not fit into the memories is dropped as a whole and counted in DROPPED
+
+{F:heat} shows the lists of the picture in {F:final}. Large triangles near the camera appear in many lists, but most entries come from the many small triangles near the horizon.
+
+::fig heat | List entries per tile for one picture of a race (C model)
+
+::fig edges [images/edges.png, 46%] | The triangles behind these lists, drawn as outlines

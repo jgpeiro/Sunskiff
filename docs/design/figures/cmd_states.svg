@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" width="600" height="150">
+<rect width="600" height="150" fill="#f6f6f6"/>
+<rect x="20" y="50" width="92" height="44" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="66" y="69.99" font-family="Roboto, sans-serif" font-size="8.6" fill="#6b1b33" text-anchor="middle" font-weight="700">S_HEAD</text>
+<text xml:space="preserve" x="66" y="79.49" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">wait for a packet</text>
+<rect x="212" y="50" width="92" height="44" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="258" y="69.99" font-family="Roboto, sans-serif" font-size="8.6" fill="#6b1b33" text-anchor="middle" font-weight="700">S_PAY</text>
+<text xml:space="preserve" x="258" y="79.49" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">take payload words</text>
+<polyline points="112,62 212,62" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="212,62 207.4,63.93 207.4,60.07" fill="#333333"/>
+<text xml:space="preserve" x="162" y="58" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">header taken (clear)</text>
+<polyline points="212,84 112,84" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="112,84 116.6,82.07 116.6,85.93" fill="#333333"/>
+<text xml:space="preserve" x="162" y="95" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">last word: pulse</text>
+<polyline points="40,50 40,32 84,32 84,50" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="84,50 82.07,45.4 85.93,45.4" fill="#333333"/>
+<text xml:space="preserve" x="62" y="28" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">END, NOP, unknown</text>
+<text xml:space="preserve" x="334" y="26" font-family="Roboto, sans-serif" font-size="7.6" fill="#333333" text-anchor="start" font-weight="700">clear = the old state is no longer needed</text>
+<text xml:space="preserve" x="334" y="46" font-family="'Roboto Mono', monospace" font-size="7" fill="#c0335a" text-anchor="start" font-weight="400">every packet</text>
+<text xml:space="preserve" x="398" y="46" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">no draw in progress: fetch, vertex and primitive unit idle</text>
+<text xml:space="preserve" x="334" y="65" font-family="'Roboto Mono', monospace" font-size="7" fill="#c0335a" text-anchor="start" font-weight="400">BEGIN</text>
+<text xml:space="preserve" x="398" y="65" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">+ setup, binner, raster and resolve idle</text>
+<text xml:space="preserve" x="334" y="84" font-family="'Roboto Mono', monospace" font-size="7" fill="#c0335a" text-anchor="start" font-weight="400">SKYLUT</text>
+<text xml:space="preserve" x="398" y="84" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">+ raster and resolve idle (the table is in use)</text>
+<text xml:space="preserve" x="334" y="103" font-family="'Roboto Mono', monospace" font-size="7" fill="#c0335a" text-anchor="start" font-weight="400">END</text>
+<text xml:space="preserve" x="398" y="103" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">+ setup, binner, raster and resolve idle</text>
+<text xml:space="preserve" x="300" y="140" font-family="Roboto, sans-serif" font-size="6.8" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">MATRIX, LIGHT and MATERIAL overwrite registers and memory in place, therefore they wait for the previous draw</text>
+</svg>

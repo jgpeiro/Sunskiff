@@ -1,0 +1,8 @@
+# synth.ys - resource estimate for a Xilinx Artix-7 (not a full implementation)
+read_verilog -sv rtl/bus/axi_arbiter.v rtl/bus/axil_interconnect.v rtl/bus/axil_regs.v rtl/bus/axil_to_axi.v
+read_verilog -sv rtl/cpu/cpu_subsystem.v rtl/io/gamepad_regs.v rtl/io/sys_regs.v rtl/video/video_out.v
+read_verilog -sv rtl/gpu/gpu_binner.v rtl/gpu/gpu_cmd.v rtl/gpu/gpu_div.v rtl/gpu/gpu_mesh_fetch.v rtl/gpu/gpu_pixel.v rtl/gpu/gpu_primitive.v rtl/gpu/gpu_project.v
+read_verilog -sv rtl/gpu/gpu_raster.v rtl/gpu/gpu_resolve.v rtl/gpu/gpu_setup.v rtl/gpu/gpu_sky.v rtl/gpu/gpu_tilebuf.v rtl/gpu/gpu_top.v rtl/gpu/gpu_vertex.v
+read_verilog rtl/top/soc_top.v third_party/picorv32.v third_party/hvsync_generator.v third_party/gamepad_pmod.v
+synth_xilinx -family xc7 -top soc_top -flatten
+stat -tech xilinx

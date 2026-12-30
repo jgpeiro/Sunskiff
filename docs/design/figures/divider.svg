@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 128" width="600" height="128">
+<rect width="600" height="128" fill="#f6f6f6"/>
+<rect x="20" y="36" width="104" height="56" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="72" y="53.06" font-family="Roboto, sans-serif" font-size="8" fill="#1f3d6b" text-anchor="middle" font-weight="700">load</text>
+<text xml:space="preserve" x="72" y="62.48" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">remainder = high bits</text>
+<text xml:space="preserve" x="72" y="71.19" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">saturate if they are</text>
+<text xml:space="preserve" x="72" y="79.9" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">&gt;= denominator</text>
+<rect x="168" y="36" width="150" height="56" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="243" y="53.06" font-family="Roboto, sans-serif" font-size="8" fill="#1f3d6b" text-anchor="middle" font-weight="700">one step per clock</text>
+<text xml:space="preserve" x="243" y="62.48" font-family="'Roboto Mono', monospace" font-size="6.204" fill="#444" text-anchor="middle" font-weight="400">part = {rem, next bit}</text>
+<text xml:space="preserve" x="243" y="71.19" font-family="'Roboto Mono', monospace" font-size="6.204" fill="#444" text-anchor="middle" font-weight="400">part &gt;= den: subtract, q = 1</text>
+<text xml:space="preserve" x="243" y="79.9" font-family="'Roboto Mono', monospace" font-size="6.204" fill="#444" text-anchor="middle" font-weight="400">else: keep, q = 0</text>
+<rect x="362" y="36" width="90" height="56" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="407" y="57.42" font-family="Roboto, sans-serif" font-size="8" fill="#1f3d6b" text-anchor="middle" font-weight="700">quotient</text>
+<text xml:space="preserve" x="407" y="66.83" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">QW bits after</text>
+<text xml:space="preserve" x="407" y="75.55" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">QW clocks</text>
+<rect x="484" y="36" width="100" height="56" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="534" y="57.42" font-family="Roboto, sans-serif" font-size="8" fill="#1f3d6b" text-anchor="middle" font-weight="700">result</text>
+<text xml:space="preserve" x="534" y="66.83" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">all ones when</text>
+<text xml:space="preserve" x="534" y="75.55" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">it does not fit</text>
+<polyline points="124,64 168,64" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="168,64 163.4,65.93 163.4,62.07" fill="#4a6fa5"/>
+<polyline points="318,64 362,64" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="362,64 357.4,65.93 357.4,62.07" fill="#4a6fa5"/>
+<polyline points="452,64 484,64" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="484,64 479.4,65.93 479.4,62.07" fill="#4a6fa5"/>
+<polyline points="290,36 290,20 196,20 196,36" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="196,36 194.07,31.4 197.93,31.4" fill="#333333"/>
+<text xml:space="preserve" x="243" y="16" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">QW times</text>
+<text xml:space="preserve" x="300" y="114" font-family="Roboto, sans-serif" font-size="6.8" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">gpu_div.v: parameters NW, DW, QW (numerator, denominator, quotient bits); eleven instances in the GPU</text>
+</svg>

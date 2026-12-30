@@ -1,0 +1,85 @@
+# Graphics Unit: Overview {#gpu}
+
+## Why tiles
+
+Four samples per pixel at 640 x 480 are 1.2 million samples. If depth and colour were kept in external memory, every visible sample would cost several accesses, and all triangles behind it as well. The GPU therefore first sorts all triangles into 20 x 15 tiles and then draws one tile after the other. Depth and colour of a tile fit into on-chip memory. The external memory only sees meshes going in and finished pixels going out: 614 KB per picture, however often a pixel is painted over.
+
+::fig pipeline | The graphics pipeline: a geometry half that runs once per picture and a tile half that runs 300 times
+
+::table gpu-units [22 14 64] | The modules of the GPU
+Module | Section | Work
+`gpu_cmd` | {S:cmd} | command FIFO and decoder, drawing state
+`gpu_mesh_fetch` | {S:fetch} | reads meshes with AXI4 bursts
+`gpu_vertex`, `gpu_project` | {S:vertex} | matrix, projection, vertex memory
+`gpu_primitive` | {S:primitive} | lights, rejects and clips triangles
+`gpu_setup`, `gpu_div` | {S:setup} | edge and plane equations
+`gpu_binner` | {S:binner} | triangle memory and tile lists
+`gpu_raster` | {S:raster} | finds the covered samples
+`gpu_sky` | {S:sky} | background colour
+`gpu_pixel` | {S:pixel} | depth test, fog, blending
+`gpu_tilebuf` | {S:banks} | tile memory, two banks
+`gpu_resolve` | {S:resolve} | filter, dither, write to memory
+`gpu_top` |  | registers, connections, statistics
+
+## Number formats {#formats}
+
+The GPU has no floating point. The formats in {T:formats} are a contract between the Verilog and the C model.
+
+::table formats [30 34 36] | Number formats
+Value | Format | Remark
+mesh vertex | 16-bit signed x, y, z | 64, 256 or 1 024 steps per metre
+vertex value `a` | 8-bit | brightness of opaque, opacity of blended triangles
+matrix element | 18-bit signed, 14 fraction bits | fits one DSP block
+translation, view space | 32-bit signed, 12 fraction bits | metres; stored with 28 bits
+screen x, y | 16-bit signed, 1/16 sample | the screen has 1 280 x 960 samples
+depth | 24-bit, 2^34 / z | larger is nearer; near plane at 0.5 m
+gradients | 10 fraction bits per sample | depth and `a`
+
+The reciprocal of the distance is linear on the screen, so it can be interpolated exactly, and it gives near objects a finer resolution than distant ones.
+
+## Commands {#commands}
+
+The processor describes a picture as a stream of 32-bit words. Every packet starts with a header ({F:w_header}); the opcode tells how many payload words follow.
+
+::fig w_header | Header of a command packet
+
+::table commands [8 16 26 50] | Commands
+Op | Name | Argument | Payload
+1 | BEGIN | - | picture address; sky level at sample (0, 0); its change per sample to the right and downwards (16.16); fog colour; fog parameters ({F:w_begin})
+2 | MATRIX | - | nine matrix elements row by row, three translations
+3 | LIGHT | - | light direction x, y, z (14 fraction bits, object space); ambient colour; sun colour (`0x80` = 1.0)
+4 | MATERIAL | index | colour and opacity; flags ({F:w_material})
+5 | DRAW | flat, material offset | mesh address ({F:w_draw})
+6 | SKYLUT | index 0 .. 63 | colour
+7 | END | - | none; starts the tiles
+
+::fig w_begin | Fog parameters in the last payload word of BEGIN
+
+::fig w_draw | DRAW packet: the material offset is added to the material number of every triangle; `flat` selects screen coordinates
+
+### Materials
+
+A material is a colour with an opacity and seven flag bits. There are 256 of them. The material offset of a draw call selects another range of the table: the six liveries of the skiff are one mesh drawn with six offsets.
+
+::fig w_material | Payload of MATERIAL
+
+::table flags [14 86] | Material flags
+Flag | Effect
+blend | 0 opaque, 1 alpha, 2 additive; only opaque triangles write depth
+UNLIT | colour without lighting: lamps, jets, sky, display
+2SIDE | visible from both sides
+NOFOG | not changed by fog: sky and display
+DECAL | depth raised by 1/512: road markings, shadows and light spill win over the road they lie on
+NOZ | no depth test: sky and display
+
+### Meshes
+
+A mesh is a block of 64-bit words in external memory: a header, up to 256 vertices and any number of triangles ({F:w_mesh}). Three vertex numbers, the material and the normal of a triangle fit into one word, one beat on the bus.
+
+::fig w_mesh | Mesh words: header, vertex and triangle, each shown as its upper and lower half
+
+## How a picture builds up {#order}
+
+Opaque triangles may come in any order, because the depth test sorts them. Blended triangles show what is behind them, so they come later. {F:buildup} shows the order the firmware uses.
+
+::fig buildup [images/build0.png, images/build1.png, images/build2.png, images/build3.png, images/final.png, images/depth.png] | One picture after each group of draw calls: sky and skyline; road; city; ships with shadows, jets and trails; display. Last: the depth memory (near is bright)

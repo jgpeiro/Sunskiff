@@ -1,0 +1,18 @@
+# Design Review Notes {#review}
+
+This chapter collects observations made while writing this document. They do not affect the pictures or the race in a visible way; they are things that a user or a future version should know.
+
+::table review [5 18 45 32] | Observations
+# | Topic | Observation | Impact
+1 | Seams in the road | Every road piece has its own origin, so common edges are rounded separately. Single samples between two pieces can show the background; they are visible as dark points in the depth picture of {F:buildup}. | one of four samples of a pixel, hardly visible; a small overlap would remove it
+2 | Bus errors | The AXI ports have no response signals; errors of a memory controller are not noticed. | none with a working memory; add RRESP and BRESP for a product
+3 | Address bit 31 | The bridge passes the processor's address on unchanged, while GPU and video count from zero. | the memory controller must ignore bit 31
+4 | Mirrored registers | Only the low address bits of a register block are decoded, and byte enables are ignored. | registers appear repeatedly; use word accesses
+5 | Late lines | There is no flag for a line that arrives too late. | not seen in 1 037 frames; a flag would help on a real board
+6 | Setup unit | 50 clocks per triangle, 34 of them in the dividers. | limits the geometry half; two quotient bits per clock would save 17
+7 | State without copies | MATRIX and LIGHT wait until the previous draw is finished. | the FIFO hides it; copies would let small draws overlap
+8 | Vertex value | `a` is interpolated linearly on the screen, not in space. | visible only on long faces close to the camera; the game uses it for effects and distant shading
+9 | Triangle memory | The race fills up to 91 % of it. | more scenery needs a larger memory or shorter view distances
+10 | Second gamepad | The driver supports two controllers, the register keeps the first. | set BIT_WIDTH to 24 for a second player
+11 | Switches | The eight switches can be read, but the game does not use them. | free for options
+12 | Sound | There is no sound. | a small synthesiser would fit as another AXI4-Lite slave

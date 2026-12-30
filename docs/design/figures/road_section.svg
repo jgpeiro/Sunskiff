@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 172" width="600" height="172">
+<rect width="600" height="172" fill="#f6f6f6"/>
+<polygon points="92,96 80.8,84 77.6,79.2 64.8,56 50.4,57.6 66.4,124.8 533.6,124.8 549.6,57.6 535.2,56 522.4,79.2 519.2,84 508,96" fill="#cfc3cb" stroke="#6b5870"/>
+<line x1="92" y1="96" x2="180.0" y2="96" stroke="#5C5366" stroke-width="4"/>
+<line x1="180.0" y1="96" x2="264.8" y2="96" stroke="#4A4256" stroke-width="4"/>
+<line x1="264.8" y1="96" x2="354.4" y2="96" stroke="#6E6272" stroke-width="4"/>
+<line x1="354.4" y1="96" x2="434.4" y2="96" stroke="#5C5366" stroke-width="4"/>
+<line x1="434.4" y1="96" x2="508" y2="96" stroke="#3C3548" stroke-width="4"/>
+<line x1="80.8" y1="84" x2="77.6" y2="79.2" stroke="#FFC060" stroke-width="5"/>
+<line x1="519.2" y1="84" x2="522.4" y2="79.2" stroke="#5fd9b0" stroke-width="5"/>
+<polyline points="300,96 300,38.4" fill="none" stroke="#c0335a" stroke-width="1.0"/>
+<polygon points="300,38.4 301.93,43 298.07,43" fill="#c0335a"/>
+<text xml:space="preserve" x="304" y="43.2" font-family="Roboto, sans-serif" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">up</text>
+<polyline points="300,96 357.6,96" fill="none" stroke="#c0335a" stroke-width="1.0"/>
+<polygon points="357.6,96 353,97.93 353,94.07" fill="#c0335a"/>
+<text xml:space="preserve" x="359.2" y="91" font-family="Roboto, sans-serif" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">right (x &gt; 0)</text>
+<text xml:space="preserve" x="88.8" y="41.6" font-family="Roboto, sans-serif" font-size="6.8" fill="#555" text-anchor="start" font-weight="400">barrier with light strip: amber left</text>
+<text xml:space="preserve" x="511.2" y="41.6" font-family="Roboto, sans-serif" font-size="6.8" fill="#555" text-anchor="end" font-weight="400">mint right</text>
+<text xml:space="preserve" x="300" y="142.4" font-family="Roboto, sans-serif" font-size="6.8" fill="#555" text-anchor="middle" font-weight="400">deck, visible from below at the overpass</text>
+<path d="M92,150.4 h416" stroke="#333333" stroke-width=".8"/>
+<text xml:space="preserve" x="300" y="159.4" font-family="Roboto, sans-serif" font-size="7" fill="#333333" text-anchor="middle" font-weight="400">26 m: five strips of road, patches in five greys</text>
+</svg>

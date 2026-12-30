@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 214" width="600" height="214">
+<rect width="600" height="214" fill="#f6f6f6"/>
+<rect x="14" y="26" width="150" height="24" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="89" y="35.76" font-family="Roboto, sans-serif" font-size="7.6" fill="#6e3b0c" text-anchor="middle" font-weight="700">0 video output</text>
+<text xml:space="preserve" x="89" y="44.92" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">10 bursts of 16 per line</text>
+<polyline points="164,38 232,38" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="232,38 227.4,39.93 227.4,36.07" fill="#4a6fa5"/>
+<rect x="14" y="56" width="150" height="24" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="89" y="65.76" font-family="Roboto, sans-serif" font-size="7.6" fill="#6e3b0c" text-anchor="middle" font-weight="700">1 mesh fetch</text>
+<text xml:space="preserve" x="89" y="74.92" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">bursts of up to 16</text>
+<polyline points="164,68 232,68" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="232,68 227.4,69.93 227.4,66.07" fill="#4a6fa5"/>
+<rect x="14" y="86" width="150" height="24" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="89" y="95.76" font-family="Roboto, sans-serif" font-size="7.6" fill="#6b1b33" text-anchor="middle" font-weight="700">2 CPU bridge</text>
+<text xml:space="preserve" x="89" y="104.92" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">single beats</text>
+<polyline points="164,98 232,98" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="232,98 227.4,99.93 227.4,96.07" fill="#4a6fa5"/>
+<rect x="14" y="134" width="150" height="24" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="89" y="143.76" font-family="Roboto, sans-serif" font-size="7.6" fill="#6e3b0c" text-anchor="middle" font-weight="700">0 resolve unit</text>
+<text xml:space="preserve" x="89" y="152.92" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">bursts of 8, finished pixels</text>
+<polyline points="164,146 232,146" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="232,146 227.4,147.93 227.4,144.07" fill="#4a6fa5"/>
+<rect x="14" y="164" width="150" height="24" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="89" y="173.76" font-family="Roboto, sans-serif" font-size="7.6" fill="#6b1b33" text-anchor="middle" font-weight="700">1 CPU bridge</text>
+<text xml:space="preserve" x="89" y="182.92" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">single beats, light trails</text>
+<polyline points="164,176 232,176" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="232,176 227.4,177.93 227.4,174.07" fill="#4a6fa5"/>
+<text xml:space="preserve" x="14" y="19" font-family="Roboto, sans-serif" font-size="7.4" fill="#4a6fa5" text-anchor="start" font-weight="700">readers</text>
+<text xml:space="preserve" x="14" y="128" font-family="Roboto, sans-serif" font-size="7.4" fill="#4a6fa5" text-anchor="start" font-weight="700">writers</text>
+<rect x="232" y="26" width="150" height="84" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="307" y="52.25" font-family="Roboto, sans-serif" font-size="8.2" fill="#1f3d6b" text-anchor="middle" font-weight="700">read grant rg</text>
+<text xml:space="preserve" x="307" y="61.9" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">lowest port number first</text>
+<text xml:space="preserve" x="307" y="70.88" font-family="'Roboto Mono', monospace" font-size="6.3919999999999995" fill="#444" text-anchor="middle" font-weight="400">x &amp; (~x + 1)</text>
+<text xml:space="preserve" x="307" y="79.85" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400"></text>
+<text xml:space="preserve" x="307" y="88.83" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">held until RLAST</text>
+<rect x="232" y="134" width="150" height="54" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="307" y="154.23" font-family="Roboto, sans-serif" font-size="8.2" fill="#1f3d6b" text-anchor="middle" font-weight="700">write grant wg</text>
+<text xml:space="preserve" x="307" y="163.88" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">lowest port number first</text>
+<text xml:space="preserve" x="307" y="172.85" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">held until BVALID</text>
+<rect x="442" y="60" width="144" height="92" rx="2" fill="#f8e9bd" stroke="#c9a23c" stroke-width="0.8"/>
+<text xml:space="preserve" x="514" y="85.91" font-family="Roboto, sans-serif" font-size="8.6" fill="#5f4a10" text-anchor="middle" font-weight="700">External memory</text>
+<text xml:space="preserve" x="514" y="95.61" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">64-bit AXI4</text>
+<text xml:space="preserve" x="514" y="104.59" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">simulation: axi_ram.v</text>
+<text xml:space="preserve" x="514" y="113.56" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">one shared data bus,</text>
+<text xml:space="preserve" x="514" y="122.54" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">14 clocks before the</text>
+<text xml:space="preserve" x="514" y="131.52" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">first beat</text>
+<polyline points="382,68 442,86" fill="none" stroke="#4a6fa5" stroke-width="1.6"/>
+<polygon points="442,86 437.04,86.53 438.15,82.83" fill="#4a6fa5"/>
+<polygon points="382,68 386.96,67.47 385.85,71.17" fill="#4a6fa5"/>
+<text xml:space="preserve" x="410" y="70" font-family="Roboto, sans-serif" font-size="6.6" fill="#4a6fa5" text-anchor="middle" font-weight="400">AR R</text>
+<polyline points="382,160 442,128" fill="none" stroke="#4a6fa5" stroke-width="1.6"/>
+<polygon points="442,128 438.85,131.87 437.03,128.46" fill="#4a6fa5"/>
+<polygon points="382,160 385.15,156.13 386.97,159.54" fill="#4a6fa5"/>
+<text xml:space="preserve" x="406" y="160" font-family="Roboto, sans-serif" font-size="6.6" fill="#4a6fa5" text-anchor="middle" font-weight="400">AW W B</text>
+<text xml:space="preserve" x="300" y="206" font-family="Roboto, sans-serif" font-size="6.8" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">the video output comes first because the beam cannot wait</text>
+</svg>

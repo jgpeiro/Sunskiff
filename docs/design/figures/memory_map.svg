@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 222" width="600" height="222">
+<rect x="104" y="6" width="128" height="28" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="168" y="22.81" font-family="Roboto, sans-serif" font-size="7.8" fill="#1f3d6b" text-anchor="middle" font-weight="700">External memory window</text>
+<text xml:space="preserve" x="98" y="14" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#777" text-anchor="end" font-weight="400">0xFFFF_FFFF</text>
+<text xml:space="preserve" x="98" y="32" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#333333" text-anchor="end" font-weight="700">0x8000_0000</text>
+<text xml:space="preserve" x="240" y="22.5" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">8 MB used, repeated: assets +0x000000 · picture 0 +0x200000 · picture 1 +0x300000 · trails +0x400000</text>
+<rect x="104" y="42" width="128" height="28" rx="2" fill="#dcf0dc" stroke="#63aa70" stroke-width="0.8"/>
+<text xml:space="preserve" x="168" y="58.81" font-family="Roboto, sans-serif" font-size="7.8" fill="#1f5a2b" text-anchor="middle" font-weight="700">System registers</text>
+<text xml:space="preserve" x="98" y="50" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#777" text-anchor="end" font-weight="400">0x1003_FFFF</text>
+<text xml:space="preserve" x="98" y="68" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#333333" text-anchor="end" font-weight="700">0x1003_0000</text>
+<text xml:space="preserve" x="240" y="58.5" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">CLOCKS +00 · CONSOLE +04 · SWITCHES +08 · MAILBOX +40 .. +7C</text>
+<rect x="104" y="78" width="128" height="28" rx="2" fill="#d7efed" stroke="#57a9a2" stroke-width="0.8"/>
+<text xml:space="preserve" x="168" y="94.81" font-family="Roboto, sans-serif" font-size="7.8" fill="#145a54" text-anchor="middle" font-weight="700">Gamepad</text>
+<text xml:space="preserve" x="98" y="86" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#777" text-anchor="end" font-weight="400">0x1002_FFFF</text>
+<text xml:space="preserve" x="98" y="104" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#333333" text-anchor="end" font-weight="700">0x1002_0000</text>
+<text xml:space="preserve" x="240" y="94.5" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">PAD +00</text>
+<rect x="104" y="114" width="128" height="28" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="168" y="130.81" font-family="Roboto, sans-serif" font-size="7.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">Video</text>
+<text xml:space="preserve" x="98" y="122" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#777" text-anchor="end" font-weight="400">0x1001_FFFF</text>
+<text xml:space="preserve" x="98" y="140" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#333333" text-anchor="end" font-weight="700">0x1001_0000</text>
+<text xml:space="preserve" x="240" y="130.5" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">PICTURE +00 · BLANKS +04</text>
+<rect x="104" y="150" width="128" height="28" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="168" y="166.81" font-family="Roboto, sans-serif" font-size="7.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">GPU</text>
+<text xml:space="preserve" x="98" y="158" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#777" text-anchor="end" font-weight="400">0x1000_FFFF</text>
+<text xml:space="preserve" x="98" y="176" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#333333" text-anchor="end" font-weight="700">0x1000_0000</text>
+<text xml:space="preserve" x="240" y="166.5" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">ID +00 · STATUS +04 · FIFO +08 · counters +10 .. +24</text>
+<rect x="104" y="186" width="128" height="28" rx="2" fill="#f8e9bd" stroke="#c9a23c" stroke-width="0.8"/>
+<text xml:space="preserve" x="168" y="202.81" font-family="Roboto, sans-serif" font-size="7.8" fill="#5f4a10" text-anchor="middle" font-weight="700">Firmware memory 128 KB</text>
+<text xml:space="preserve" x="98" y="194" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#777" text-anchor="end" font-weight="400">0x0001_FFFF</text>
+<text xml:space="preserve" x="98" y="212" font-family="'Roboto Mono', monospace" font-size="6.2" fill="#333333" text-anchor="end" font-weight="700">0x0000_0000</text>
+<text xml:space="preserve" x="240" y="202.5" font-family="Roboto, sans-serif" font-size="6.9" fill="#444" text-anchor="start" font-weight="400">.init, .text, .rodata, .bss, stack (initial SP 0x0002_0000)</text>
+</svg>

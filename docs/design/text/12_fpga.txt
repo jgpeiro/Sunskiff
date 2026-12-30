@@ -1,0 +1,31 @@
+# FPGA Implementation {#fpga}
+
+## Area
+
+The complete console was synthesised with Yosys for the Artix-7 family. {F:area} shows the units with everything below them.
+
+::fig area | Area by unit
+
+::table resources [34 22 22 22] | Resources of the complete console (flattened) compared with an XC7A200T
+Resource | Used | Available | %
+LUT | 12 245 | 134 600 | 9
+flip-flops | 9 227 | 269 200 | 3
+DSP48 | 137 | 740 | 19
+block RAM, 36 kbit | 186.5 | 365 | 51
+
+Block RAM decides about the size of the device: 133 of the 187 blocks belong to the binner, most of them to the triangle memory with its 8 192 records of 466 bits. Halving that memory would make the design fit smaller devices, at the price of a simpler city. The pixel pipeline uses more than half of all DSP blocks, 18 per lane.
+
+## Build flow
+
+::fig flow | Build and test flow; grey steps have not been done yet
+
+## What a board needs {#board}
+
+`soc_top.v` is independent of the board. For a real FPGA it needs:
+
+- a clock manager with 100 MHz and 25 MHz, and a reset that is released when it has locked
+- a memory controller with a 64-bit AXI4 port for the DDR memory, connected to `m_*`; it must ignore address bit 31, which is set in accesses of the processor
+- a loader that copies `assets.hex` from flash into the external memory before `rst_n` is released
+- pins for the VGA and gamepad Pmods, and constraints for the crossings in {S:clocks}
+
+Place and route has not been done, so 100 MHz is a goal and not a result. The longest paths are expected in the walker, where the coverage test, the jump decision and the next edge values follow each other in one clock, and in the edge multipliers of the setup unit.

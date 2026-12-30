@@ -1,0 +1,70 @@
+# Assets and World {#assets}
+
+All content is made by Python scripts in `tools/`. There are no image files: colours are materials, details are geometry, and letters are strokes.
+
+## The asset pipeline
+
+::fig asset_flow | From modelling scripts to memory image, tables and OBJ file
+
+`meshlib.py` is a small modelling library: triangles with one material and one normal, boxes, fans, and lofts that connect a list of cross-sections. A direction or an inner point tells which side of a face is visible, so the winding of the vertices is always right. The exporter stops when a mesh has more than 256 vertices or leaves the 16-bit range; this limit shaped several models, for example the grandstand, which consists of two crowd halves and a roof.
+
+`make assets` also writes `world.obj`, the complete world with colours, for viewing in any 3D program.
+
+::table mesh-list [30 14 14 42] | The most important meshes
+Mesh | Vertices | Triangles | Content
+skiff | 136 | 215 | the ship, in 14 colour slots of a livery
+jet | 57 | 36 | flames and halos of three engines
+six buildings | 87 .. 216 | 102 .. 242 | see {F:towers}
+road, detailed | up to 143 | up to 170 | 32 m of road with barriers, lamps, light spill
+road, simple | 30 | 40 | the same piece for distances above 120 m
+grandstand half | 232 | 90 | seats and 70 spectators
+sky, clouds, sea, skyline | 133 .. 234 | 71 .. 156 | background, drawn around the camera
+circuit map | 244 | 242 | the outline on the display
+
+## The skiff {#skiff}
+
+::fig skiff [images/skiff0.png, images/skiff2.png, images/skiff1.png, images/skiff3.png] | The skiff from behind, from the front, from the side and from above
+
+The skiff is an original design: two slim floats, an arched wing and a central pod. Three equal engines, two at the ends of the floats and one behind the pod, share the same five-sided cross-section ({F:jets}). Its mesh uses 1 024 steps per metre.
+
+::fig jets [images/jets.png, 62%] | The engines with their flames: crossed blades and halos with additive blending that fade out along the vertex value
+
+A livery is a block of 16 materials. `palette.py` defines six of them for the invented teams Tern, Okapi, Juniper, Saffron, Cobalt and Madder; the material offset of the draw call selects one ({F:liveries}).
+
+::fig liveries [images/liveries.png] | One mesh, six liveries
+
+## The circuit {#circuit}
+
+Cala Sorrel is a closed spline through 19 control points, sampled at 360 nodes ({F:circuit}). Each node has a position, three directions that include the banking, the bend, and the offset of the racing line.
+
+::fig circuit | Plan of the circuit. Colour shows the height; the road crosses above itself behind the start
+
+::fig profile | Height and banking along the circuit
+
+Banking follows the bend and is limited to 0.42 rad; the steepest place reaches 16 degrees. The racing line is computed from the bend at the node and the bend ahead: it swings out before a corner and goes to the inside in it.
+
+::fig road_section | Cross-section of the road
+
+The road is exported in 90 pieces of four nodes ({F:road_section}). Lamps on the barriers are amber on the left and mint on the right, which helps to read the direction of a bend. The long evening shadows on the road are baked into the pieces as dark, transparent decals.
+
+## The city
+
+::fig towers [images/towers.png, 88%] | The six buildings: low quarter, needles with bridge, terraces on a stem, stacked blocks, sail, twisted tower
+
+The exporter places 88 buildings with random turn and size, never closer to the road than their radius plus 21 m. A fixed seed makes the result repeatable. Seven airships float above the city.
+
+::fig props [images/props.png, 84%] | Start gate, rib, flags and the billboards of four invented brands
+
+::fig stand [images/stand.png, 52%] | A grandstand: roof and two crowd halves
+
+::fig world [images/world.png, 76%] | The world from above, drawn by the C model with raised limits
+
+## Light and colour
+
+::table light [26 24 50] | Light and atmosphere (palette.py)
+Setting | Value | Effect
+sun direction | (-0.62, 0.34, 0.70) | low, ahead on the left at the start
+sun colour | `0x86704E` | warm
+ambient colour | `0x5A5474` | violet shadows
+fog colour | `0xEBAA86` | horizon
+fogK, fogmin | 640, 40 | clear up to 160 m, never below 16 % of the own colour

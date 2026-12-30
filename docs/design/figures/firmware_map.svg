@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 82" width="600" height="82">
+<rect x="10" y="22" width="127.6" height="34" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="73.8" y="36.82" font-family="Roboto, sans-serif" font-size="7.4" fill="#6b1b33" text-anchor="middle" font-weight="700">code</text>
+<text xml:space="preserve" x="73.8" y="45.74" font-family="Roboto, sans-serif" font-size="6.2" fill="#444" text-anchor="middle" font-weight="400">18.3 KB</text>
+<rect x="137.6" y="22" width="174" height="34" rx="2" fill="#f8e9bd" stroke="#c9a23c" stroke-width="0.8"/>
+<text xml:space="preserve" x="224.6" y="36.82" font-family="Roboto, sans-serif" font-size="7.4" fill="#5f4a10" text-anchor="middle" font-weight="700">tables: circuit, scenery, materials, sky</text>
+<text xml:space="preserve" x="224.6" y="45.74" font-family="Roboto, sans-serif" font-size="6.2" fill="#444" text-anchor="middle" font-weight="400">22.2 KB</text>
+<rect x="311.6" y="22" width="46.4" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="334.8" y="36.82" font-family="Roboto, sans-serif" font-size="7.4" fill="#3c2b66" text-anchor="middle" font-weight="700">.bss</text>
+<text xml:space="preserve" x="334.8" y="45.74" font-family="Roboto, sans-serif" font-size="6.2" fill="#444" text-anchor="middle" font-weight="400">2.1 KB</text>
+<rect x="358" y="22" width="162.4" height="34" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="439.2" y="36.82" font-family="Roboto, sans-serif" font-size="7.4" fill="#333333" text-anchor="middle" font-weight="700">free</text>
+<text xml:space="preserve" x="439.2" y="45.74" font-family="Roboto, sans-serif" font-size="6.2" fill="#444" text-anchor="middle" font-weight="400">84 KB</text>
+<rect x="520.4" y="22" width="69.6" height="34" rx="2" fill="#dcf0dc" stroke="#63aa70" stroke-width="0.8"/>
+<text xml:space="preserve" x="555.2" y="36.82" font-family="Roboto, sans-serif" font-size="7.4" fill="#1f5a2b" text-anchor="middle" font-weight="700">stack</text>
+<text xml:space="preserve" x="555.2" y="45.74" font-family="Roboto, sans-serif" font-size="6.2" fill="#444" text-anchor="middle" font-weight="400">from 0x2_0000 down</text>
+<text xml:space="preserve" x="10" y="17" font-family="'Roboto Mono', monospace" font-size="6.4" fill="#333333" text-anchor="start" font-weight="400">0x0000_0000</text>
+<text xml:space="preserve" x="590" y="17" font-family="'Roboto Mono', monospace" font-size="6.4" fill="#333333" text-anchor="end" font-weight="400">0x0001_FFFF</text>
+<text xml:space="preserve" x="300" y="72" font-family="Roboto, sans-serif" font-size="6.8" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">not to scale; sizes from firmware.elf</text>
+</svg>

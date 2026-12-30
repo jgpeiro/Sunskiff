@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 262" width="600" height="262">
+<rect width="600" height="262" fill="#f6f6f6"/>
+<text xml:space="preserve" x="140" y="16" font-family="Roboto, sans-serif" font-size="7.8" fill="#333333" text-anchor="middle" font-weight="700">road coordinates (seen from above)</text>
+<path d="M60,250 C60,150 110,70 220,30 L262,92 C190,120 158,170 158,250 Z" fill="#e4dde6" stroke="#8b7f90"/><path d="M109,250 C109,160 150,95 241,61" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="7 5"/>
+<g transform="translate(128,176) rotate(38)"><polygon points="0,-17 5,2 10,-12 12,10 4,9 0,14 -4,9 -12,10 -10,-12 -5,2" fill="#c94f61" stroke="#5b1b2b" stroke-width=".7"/></g>
+<polyline points="128,176 153,122" fill="none" stroke="#888" stroke-width="1.0" stroke-dasharray="3 2"/>
+<polygon points="153,122 152.82,126.99 149.31,125.36" fill="#888"/>
+<text xml:space="preserve" x="150" y="114" font-family="Roboto, sans-serif" font-size="6.6" fill="#888" text-anchor="end" font-weight="400">along the road</text>
+<polyline points="128,176 173,119" fill="none" stroke="#c0335a" stroke-width="1.6"/>
+<polygon points="173,119 171.67,123.81 168.63,121.41" fill="#c0335a"/>
+<text xml:space="preserve" x="172" y="112" font-family="Roboto, sans-serif" font-size="6.6" fill="#c0335a" text-anchor="start" font-weight="400">v: where the hull points</text>
+<text xml:space="preserve" x="162" y="146" font-family="Roboto, sans-serif" font-size="7" fill="#c0335a" text-anchor="start" font-weight="400">yaw</text>
+<path d="M112,190 L128,176" stroke="#333333" stroke-width="1"/>
+<text xml:space="preserve" x="86" y="200" font-family="Roboto, sans-serif" font-size="6.8" fill="#333333" text-anchor="start" font-weight="400">x from the</text>
+<text xml:space="preserve" x="86" y="208" font-family="Roboto, sans-serif" font-size="6.8" fill="#333333" text-anchor="start" font-weight="400">centre line</text>
+<polyline points="109,250 111,214" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="111,214 112.67,218.7 108.82,218.49" fill="#333333"/>
+<text xml:space="preserve" x="115" y="236" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="start" font-weight="400">dist</text>
+<text xml:space="preserve" x="300" y="26" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="start" font-weight="700">one step of ship_step(), 30 times per second</text>
+<text xml:space="preserve" x="300" y="46" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">steer</text>
+<text xml:space="preserve" x="346" y="46" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">follows the pad within about 0.1 s</text>
+<text xml:space="preserve" x="300" y="63.5" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">yaw</text>
+<text xml:space="preserve" x="346" y="63.5" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">+ 1.20 rad/s x steer, + 0.75 rad/s per air brake</text>
+<text xml:space="preserve" x="300" y="81" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400"></text>
+<text xml:space="preserve" x="346" y="81" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">- 0.55 x v x bend: the road turns away below the ship</text>
+<text xml:space="preserve" x="300" y="98.5" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400"></text>
+<text xml:space="preserve" x="346" y="98.5" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">- 1.1 x yaw per second: weathervane</text>
+<text xml:space="preserve" x="300" y="116" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">v</text>
+<text xml:space="preserve" x="346" y="116" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">towards 105 m/s x thrust; turbo 140 m/s, plate + 25 m/s</text>
+<text xml:space="preserve" x="300" y="133.5" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400"></text>
+<text xml:space="preserve" x="346" y="133.5" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">sliding and air brakes cost speed</text>
+<text xml:space="preserve" x="300" y="151" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">vx</text>
+<text xml:space="preserve" x="346" y="151" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">follows v x yaw: the ship slides before it turns</text>
+<text xml:space="preserve" x="300" y="168.5" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">dist</text>
+<text xml:space="preserve" x="346" y="168.5" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">+ v (1 + x bend) dt: the inside of a bend is shorter</text>
+<text xml:space="preserve" x="300" y="186" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">barrier</text>
+<text xml:space="preserve" x="346" y="186" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">|x| &gt; 11 m: bounce, speed loss, sparks</text>
+<text xml:space="preserve" x="300" y="203.5" font-family="'Roboto Mono', monospace" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="400">plate</text>
+<text xml:space="preserve" x="346" y="203.5" font-family="Roboto, sans-serif" font-size="7.1" fill="#444" text-anchor="start" font-weight="400">within 8 m and 3.4 m: + 35 % turbo charge, 0.8 s boost</text>
+<text xml:space="preserve" x="445" y="236" font-family="Roboto, sans-serif" font-size="6.8" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">all values are 16.16 fixed point; race.c has no hardware access</text>
+</svg>

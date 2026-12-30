@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 104" width="600" height="104">
+<text xml:space="preserve" x="26" y="34" font-family="Roboto, sans-serif" font-size="31" fill="#333333" text-anchor="start" font-weight="400">Sun</text>
+<text xml:space="preserve" x="76" y="34" font-family="Roboto, sans-serif" font-size="31" fill="#c0335a" text-anchor="start" font-weight="400">skiff</text>
+<path d="M50,41 V84 H160" fill="none" stroke="#333333" stroke-width=".9"/><path d="M104,41 V62 H160" fill="none" stroke="#333333" stroke-width=".9"/>
+<text xml:space="preserve" x="164" y="64.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#333333" text-anchor="start" font-weight="400">skiff: a light racing boat; the ships are twin-hull skiffs that hover over the road</text>
+<text xml:space="preserve" x="164" y="86.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#333333" text-anchor="start" font-weight="400">Sun: the race takes place at golden hour, with a low sun, long shadows and a warm horizon</text>
+</svg>

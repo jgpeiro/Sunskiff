@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250">
+<rect width="600" height="250" fill="#f6f6f6"/>
+<rect x="12" y="18" width="128" height="150" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="76" y="65.85" font-family="Roboto, sans-serif" font-size="8.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">tile machine</text>
+<text xml:space="preserve" x="76" y="75.17" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400"></text>
+<text xml:space="preserve" x="76" y="83.62" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">T_BANK  wait for a free bank</text>
+<text xml:space="preserve" x="76" y="92.07" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">T_READ  first sky level</text>
+<text xml:space="preserve" x="76" y="100.52" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">T_CLEAR  1 027 clocks: sky</text>
+<text xml:space="preserve" x="76" y="108.96" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">T_DRAW  until all is idle</text>
+<text xml:space="preserve" x="76" y="117.41" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">T_NEXT  hand the bank over</text>
+<text xml:space="preserve" x="76" y="125.86" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">T_WAIT  next tile</text>
+<rect x="178" y="18" width="186" height="150" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="271" y="61.63" font-family="Roboto, sans-serif" font-size="8.8" fill="#1f3d6b" text-anchor="middle" font-weight="700">loader</text>
+<text xml:space="preserve" x="271" y="70.95" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400"></text>
+<text xml:space="preserve" x="271" y="79.4" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">L_NODE L_TRI  first list entry, record</text>
+<text xml:space="preserve" x="271" y="87.84" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">L_STEP  record, fetch the next ahead</text>
+<text xml:space="preserve" x="271" y="96.29" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">L_BOX  part of the box in this tile</text>
+<text xml:space="preserve" x="271" y="104.74" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">L_CALC  3 clocks: edges and planes</text>
+<text xml:space="preserve" x="271" y="113.19" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">at the corner</text>
+<text xml:space="preserve" x="271" y="121.64" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">L_TEST  can any sample be inside?</text>
+<text xml:space="preserve" x="271" y="130.08" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">L_GIVE  to the walker</text>
+<rect x="402" y="18" width="186" height="150" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="495" y="57.4" font-family="Roboto, sans-serif" font-size="8.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">walker</text>
+<text xml:space="preserve" x="495" y="66.72" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400"></text>
+<text xml:space="preserve" x="495" y="75.17" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">one block of 4 samples per clock</text>
+<text xml:space="preserve" x="495" y="83.62" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">12 coverage tests in parallel</text>
+<text xml:space="preserve" x="495" y="92.07" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400"></text>
+<text xml:space="preserve" x="495" y="100.52" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">empty block: jump 1, 4 or 8 blocks</text>
+<text xml:space="preserve" x="495" y="108.96" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">right of the triangle: next row</text>
+<text xml:space="preserve" x="495" y="117.41" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400"></text>
+<text xml:space="preserve" x="495" y="125.86" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">stops when the pixel pipe</text>
+<text xml:space="preserve" x="495" y="134.31" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">still holds the same word</text>
+<polyline points="140,90 178,90" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="178,90 173.4,91.93 173.4,88.07" fill="#dc8b40"/>
+<text xml:space="preserve" x="159" y="86" font-family="Roboto, sans-serif" font-size="6.2" fill="#dc8b40" text-anchor="middle" font-weight="400">load_go</text>
+<polyline points="364,90 402,90" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="402,90 397.4,91.93 397.4,88.07" fill="#dc8b40"/>
+<text xml:space="preserve" x="383" y="86" font-family="Roboto, sans-serif" font-size="6.2" fill="#dc8b40" text-anchor="middle" font-weight="400">give</text>
+<rect x="178" y="196" width="186" height="34" rx="2" fill="#f8e9bd" stroke="#c9a23c" stroke-width="0.8"/>
+<text xml:space="preserve" x="271" y="210.77" font-family="Roboto, sans-serif" font-size="8" fill="#5f4a10" text-anchor="middle" font-weight="700">binner memories</text>
+<text xml:space="preserve" x="271" y="220.19" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">heads, lists, triangle records</text>
+<polyline points="271,196 271,168" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="271,168 272.93,172.6 269.07,172.6" fill="#333333"/>
+<rect x="402" y="196" width="186" height="34" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="495" y="210.77" font-family="Roboto, sans-serif" font-size="8" fill="#6e3b0c" text-anchor="middle" font-weight="700">gpu_pixel</text>
+<text xml:space="preserve" x="495" y="220.19" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">address, mask, planes at the block</text>
+<polyline points="495,168 495,196" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="495,196 493.07,191.4 496.93,191.4" fill="#dc8b40"/>
+<rect x="12" y="196" width="128" height="34" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="76" y="210.77" font-family="Roboto, sans-serif" font-size="8" fill="#6e3b0c" text-anchor="middle" font-weight="700">gpu_sky</text>
+<text xml:space="preserve" x="76" y="220.19" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">level to colour, 3 clocks</text>
+<polyline points="76,168 76,196" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="76,196 74.07,191.4 77.93,191.4" fill="#dc8b40"/>
+</svg>

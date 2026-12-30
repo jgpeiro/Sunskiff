@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 146" width="600" height="146">
+<rect width="600" height="146" fill="#f6f6f6"/>
+<line x1="44" y1="120" x2="586" y2="120" stroke="#ddd" stroke-width=".6"/>
+<text xml:space="preserve" x="40" y="122.4" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">0</text>
+<line x1="44" y1="93" x2="586" y2="93" stroke="#ddd" stroke-width=".6"/>
+<text xml:space="preserve" x="40" y="95.4" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">1</text>
+<line x1="44" y1="66" x2="586" y2="66" stroke="#ddd" stroke-width=".6"/>
+<text xml:space="preserve" x="40" y="68.4" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">2</text>
+<line x1="44" y1="39" x2="586" y2="39" stroke="#ddd" stroke-width=".6"/>
+<text xml:space="preserve" x="40" y="41.4" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">3</text>
+<line x1="44" y1="12" x2="586" y2="12" stroke="#ddd" stroke-width=".6"/>
+<text xml:space="preserve" x="40" y="14.4" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">4</text>
+<text xml:space="preserve" x="44" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">0</text>
+<text xml:space="preserve" x="111.75" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">65</text>
+<text xml:space="preserve" x="179.5" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">130</text>
+<text xml:space="preserve" x="247.25" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">195</text>
+<text xml:space="preserve" x="315" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">260</text>
+<text xml:space="preserve" x="382.75" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">325</text>
+<text xml:space="preserve" x="450.5" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">390</text>
+<text xml:space="preserve" x="518.25" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">455</text>
+<text xml:space="preserve" x="586" y="129" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">520</text>
+<line x1="44" y1="29.28" x2="586" y2="29.28" stroke="#c0335a" stroke-width=".9" stroke-dasharray="4 2"/>
+<text x="583" y="26.28" font-family="Roboto, sans-serif" font-size="6.6" fill="#c0335a" text-anchor="end" stroke="#f6f6f6" stroke-width="2.4" paint-order="stroke">budget 3.36 M: two VGA frames</text>
+<polyline points="44,54.65 54.42,56.64 64.85,59.19 75.27,54.73 85.69,54.88 96.12,58.2 106.54,57.9 116.96,58.01 127.38,58.1 137.81,57.99 148.23,58.05 158.65,58.1 169.08,58.14 179.5,58.17 189.92,58.19 200.35,56.21 210.77,56.07 221.19,55.2 231.62,51.51 242.04,55.94 252.46,55.55 262.88,57.21 273.31,58.73 283.73,62.26 294.15,64.95 304.58,67.14 315,69.84 325.42,69.61 335.85,70.13 346.27,68.62 356.69,69.67 367.12,72.87 377.54,76.01 387.96,77.39 398.38,76.85 408.81,75.29 419.23,79.15 429.65,74.43 440.08,76.46 450.5,74.05 460.92,68.42 471.35,69.31 481.77,70.27 492.19,72.14 502.62,68.8 513.04,64.8 523.46,62.18 533.88,59.46 544.31,60.84 554.73,56.61 565.15,53.99 575.58,50.37" fill="none" stroke="#c0335a" stroke-width="1.2"/>
+<rect x="50" y="137" width="9" height="3" fill="#c0335a"/>
+<text xml:space="preserve" x="62" y="141" font-family="Roboto, sans-serif" font-size="6.6" fill="#333333" text-anchor="start" font-weight="400">until the picture is finished</text>
+<polyline points="44,101.96 54.42,102.14 64.85,102.36 75.27,101.24 85.69,102.1 96.12,99.39 106.54,99.39 116.96,99.43 127.38,99.47 137.81,99.47 148.23,99.47 158.65,99.47 169.08,99.47 179.5,99.47 189.92,99.47 200.35,97.76 210.77,97.4 221.19,97.61 231.62,97.43 242.04,99.62 252.46,100.25 262.88,101.37 273.31,102.77 283.73,104.43 294.15,104.61 304.58,105.59 315,106.63 325.42,107.52 335.85,107.63 346.27,107.78 356.69,107.94 367.12,107.97 377.54,108.37 387.96,108.36 398.38,108.28 408.81,108.34 419.23,108.37 429.65,108.4 440.08,108.28 450.5,108.17 460.92,107.95 471.35,107.74 481.77,107.76 492.19,107.3 502.62,105.71 513.04,105.27 523.46,102.59 533.88,102.08 544.31,99.46 554.73,97.24 565.15,96.68 575.58,96.06" fill="none" stroke="#4a78b8" stroke-width="1.2"/>
+<rect x="182.2" y="137" width="9" height="3" fill="#4a78b8"/>
+<text xml:space="preserve" x="194.2" y="141" font-family="Roboto, sans-serif" font-size="6.6" fill="#333333" text-anchor="start" font-weight="400">CPU: picture and next game step</text>
+<text xml:space="preserve" x="586" y="141" font-family="Roboto, sans-serif" font-size="6.6" fill="#666" text-anchor="end" font-weight="400">picture number</text>
+<text xml:space="preserve" x="10" y="66" font-family="Roboto, sans-serif" font-size="6.6" fill="#666" text-anchor="middle" font-weight="400" transform="rotate(-90 10 66)">million clocks</text>
+</svg>

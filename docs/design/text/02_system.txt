@@ -1,0 +1,109 @@
+# System Description
+
+This chapter describes everything around the processor and the GPU: the two buses, the address map, the memories, the clocks, the registers, and how a picture travels through the system.
+
+## Bus fabric {#bus}
+
+The processor is the only master of the control bus ({F:bus}). `axil_interconnect` compares the address with a base and a mask per slave and passes the request on; because PicoRV32 has at most one access in flight, the responses of the slaves can simply be merged. Every register block uses the same front end, `axil_regs`, which turns AXI4-Lite transfers into a write strobe and a registered read.
+
+::fig bus | The AXI4-Lite control bus with its five slaves
+
+- write address and write data are passed on together, so the address also steers the data
+- a slave may delay a write: the command FIFO does this while it is full, which makes the processor wait without any polling in software
+- an access to an address that belongs to no slave is answered by the interconnect: reads return zero, writes are ignored
+
+### The memory port
+
+`axi_arbiter` shares the 64-bit AXI4 port between three readers and two writers ({F:arbiter}). A grant lasts for one burst. The priority is fixed; the video output has the first place, because a line that comes too late would be visible.
+
+::fig arbiter | The memory arbiter: one burst per grant, reads and writes independent
+
+## Address map
+
+::fig memory_map | Address map of the processor
+
+::table map [20 20 20 12 28] | Address map
+Base | End | Region | Access | Notes
+`0x0000_0000` | `0x0001_FFFF` | firmware memory | RW | beside the bus, no wait states, reset address 0
+`0x1000_0000` | `0x1000_FFFF` | GPU | RW | see {T:gpu-regs}
+`0x1001_0000` | `0x1001_FFFF` | video | RW | see {T:video-regs}
+`0x1002_0000` | `0x1002_FFFF` | gamepad | R | see {T:pad-regs}
+`0x1003_0000` | `0x1003_FFFF` | system | RW | see {T:sys-regs}
+`0x8000_0000` | `0xFFFF_FFFF` | external memory | RW | through the bridge, single beats
+others |  | unmapped | - | read 0, write ignored
+
+## Memories
+
+The **firmware memory** is part of the processor subsystem ({S:cpu}). The **external memory** holds everything that is large ({F:ddr}). The GPU and the video output address it from zero; the processor sees it at `0x8000_0000`.
+
+::fig ddr [figures/ddr_map.svg] | Contents of the external memory
+
+The asset image is loaded before the processor starts: by `$readmemh` in simulation, by a board-specific loader on an FPGA. The two pictures are used in turn. The light trails are the only geometry that the processor writes; they too have two buffers, because the GPU may still read the trails of the last picture while the next ones are written.
+
+## Clocks and resets {#clocks}
+
+The console has two clocks: `clk` at 100 MHz for everything, and `clk_pix` at 25 MHz for the beam side of the video output. Both should come from the same clock manager, but the design does not rely on their phase. {F:clocks} shows all crossings.
+
+::fig clocks | Clock-domain crossings of the video output
+
+- the line buffer is a dual-clock memory; one half is written while the other half is shown
+- requests for a line and the start of the vertical blanking cross as toggles through three flip-flops, the third for the edge detector
+- the line number `want` changes together with its toggle and then stays stable for a whole line, so it can be read directly
+- the picture address stays in the system domain: `fb_now` takes over `fb_next` when the blanking starts, so a picture never changes in the middle
+
+The reset `rst_n` is synchronous and active low in the system domain. The pixel domain has its own two-stage synchroniser that asserts immediately and releases with `clk_pix`.
+
+## Registers {#registers}
+
+### GPU
+
+::table gpu-regs [12 20 10 58] | Registers of the GPU (base 0x1000_0000)
+Offset | Name | Access | Info
+`0x00` | ID | R | `0x534B4631`, the characters SKF1
+`0x04` | STATUS | R | see {F:w_status}: bit 0 any work left, bit 1 tiles in progress, bit 2 command FIFO empty
+`0x08` | FIFO | W | one command word; waits while the FIFO is full
+`0x10` | PICTURES | R | pictures finished since reset
+`0x14` | TRIANGLES | R | triangles stored for the current picture
+`0x18` | ENTRIES | R | tile list entries of the current picture
+`0x1C` | GEOMETRY | R | clocks from BEGIN to END of the last picture
+`0x20` | TILES | R | clocks from END until the last tile was written
+`0x24` | DROPPED | R | triangles that did not fit
+
+::fig w_status | STATUS register of the GPU
+
+### Video
+
+::table video-regs [12 20 10 58] | Registers of the video output (base 0x1001_0000)
+Offset | Name | Access | Info
+`0x00` | PICTURE | RW | address of the picture to show from the next vertical blanking on
+`0x04` | BLANKS | R | number of vertical blankings since reset (60 per second)
+
+### Gamepad
+
+::table pad-regs [12 20 10 58] | Register of the gamepad (base 0x1002_0000)
+Offset | Name | Access | Info
+`0x00` | PAD | R | see {F:w_pad}: bit 12 gamepad present, bits 11 .. 0 buttons, 1 = pressed
+
+::fig w_pad | PAD register
+
+### System
+
+::table sys-regs [12 20 10 58] | System registers (base 0x1003_0000)
+Offset | Name | Access | Info
+`0x00` | CLOCKS | R | free-running clock counter
+`0x04` | CONSOLE | W | one character for the console output
+`0x08` | SWITCHES | R | eight board switches
+`0x40` .. `0x7C` | MAILBOX | RW | 16 words that test benches can watch; the firmware writes telemetry here
+
+## The life of a picture {#life}
+
+{F:lifecycle} is the timeline of the first pictures after reset, taken from the simulation. A picture passes through four steps.
+
+::fig lifecycle | The first pictures after reset: geometry overlaps with the processor, tiles overlap with the next game step
+
+- **Build.** The processor sends about 200 draw calls (148 to 292). The GPU works on them at once: when END arrives, all triangles are transformed, clipped and sorted into tiles.
+- **Tiles.** The GPU draws the 300 tiles and writes them to the picture that is not on display. Meanwhile the processor computes the next step of the game.
+- **Present.** When the GPU is idle, the firmware writes the address of the new picture and waits for the second vertical blanking since the last change.
+- **Show.** The video output takes over the address and shows the picture for two VGA frames.
+
+Two VGA frames are 3 360 000 clocks. In the simulated race the GPU was finished after 2.1 million clocks on average ({S:speed}), so there is time in reserve.

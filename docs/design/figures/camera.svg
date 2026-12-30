@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 168" width="600" height="168">
+<rect width="600" height="168" fill="#f6f6f6"/>
+<path d="M20,132 H580" stroke="#8b7f90" stroke-width="3"/>
+<polygon points="70,80 560,20 560,160" fill="#dbe5f4" fill-opacity=".55"/>
+<polyline points="70,80 520,108" fill="none" stroke="#4a6fa5" stroke-width="1.0" stroke-dasharray="4 2"/>
+<polygon points="520,108 515.29,109.64 515.53,105.79" fill="#4a6fa5"/>
+<circle cx="70" cy="80" r="4.5" fill="#4a6fa5"/>
+<text xml:space="preserve" x="62" y="71" font-family="Roboto, sans-serif" font-size="7.6" fill="#4a6fa5" text-anchor="start" font-weight="700">camera</text>
+<polygon points="202,118 266,121 226,109" fill="#c94f61" stroke="#5b1b2b" stroke-width=".7"/>
+<circle cx="520" cy="108" r="3.5" fill="none" stroke="#4a6fa5"/>
+<text xml:space="preserve" x="550" y="82" font-family="Roboto, sans-serif" font-size="7" fill="#4a6fa5" text-anchor="end" font-weight="400">look-at point: 17 m ahead, 1.5 m high</text>
+<path d="M70,150 v-6 M70,147 H232 M232,150 v-6 M232,147 H520 M520,150 v-6 M44,80 V130" stroke="#333333" stroke-width=".7" fill="none"/>
+<text xml:space="preserve" x="151" y="157" font-family="Roboto, sans-serif" font-size="6.8" fill="#333333" text-anchor="middle" font-weight="400">9 .. 11.4 m: grows with speed and turbo</text>
+<text xml:space="preserve" x="376" y="157" font-family="Roboto, sans-serif" font-size="6.8" fill="#333333" text-anchor="middle" font-weight="400">17 m</text>
+<text xml:space="preserve" x="40" y="108" font-family="Roboto, sans-serif" font-size="6.8" fill="#333333" text-anchor="end" font-weight="400">3.9 m</text>
+<text xml:space="preserve" x="590" y="16" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="end" font-weight="400">zoom 1.24 (78 degrees wide) .. 0.97 (92 degrees) at full turbo</text>
+</svg>

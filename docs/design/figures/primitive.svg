@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 262" width="600" height="262">
+<rect width="600" height="262" fill="#f6f6f6"/>
+<rect x="14" y="24" width="82" height="36" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="55" y="39.98" font-family="Roboto, sans-serif" font-size="8.2" fill="#6e3b0c" text-anchor="middle" font-weight="700">IDLE</text>
+<text xml:space="preserve" x="55" y="49.22" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">take triangle</text>
+<rect x="112" y="24" width="82" height="36" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="153" y="39.98" font-family="Roboto, sans-serif" font-size="8.2" fill="#6e3b0c" text-anchor="middle" font-weight="700">R1</text>
+<text xml:space="preserve" x="153" y="49.22" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">vertex 0, material</text>
+<polyline points="96,42 112,42" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="112,42 107.4,43.93 107.4,40.07" fill="#dc8b40"/>
+<rect x="210" y="24" width="82" height="36" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="251" y="39.98" font-family="Roboto, sans-serif" font-size="8.2" fill="#6e3b0c" text-anchor="middle" font-weight="700">R2</text>
+<text xml:space="preserve" x="251" y="49.22" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">vertex 1, n . l</text>
+<polyline points="194,42 210,42" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="210,42 205.4,43.93 205.4,40.07" fill="#dc8b40"/>
+<rect x="308" y="24" width="82" height="36" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="349" y="39.98" font-family="Roboto, sans-serif" font-size="8.2" fill="#6e3b0c" text-anchor="middle" font-weight="700">R3</text>
+<text xml:space="preserve" x="349" y="49.22" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">vertex 2, reject</text>
+<polyline points="292,42 308,42" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="308,42 303.4,43.93 303.4,40.07" fill="#dc8b40"/>
+<rect x="406" y="24" width="82" height="36" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="447" y="39.98" font-family="Roboto, sans-serif" font-size="8.2" fill="#6e3b0c" text-anchor="middle" font-weight="700">R4</text>
+<text xml:space="preserve" x="447" y="49.22" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">lit colour</text>
+<polyline points="390,42 406,42" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="406,42 401.4,43.93 401.4,40.07" fill="#dc8b40"/>
+<rect x="504" y="24" width="82" height="36" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="545" y="39.98" font-family="Roboto, sans-serif" font-size="8.2" fill="#6e3b0c" text-anchor="middle" font-weight="700">SEND</text>
+<text xml:space="preserve" x="545" y="49.22" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">to setup</text>
+<polyline points="488,42 504,42" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="504,42 499.4,43.93 499.4,40.07" fill="#dc8b40"/>
+<polyline points="349,60 349,76 55,76 55,60" fill="none" stroke="#888" stroke-width="1.0" stroke-dasharray="3 2"/>
+<polygon points="55,60 56.93,64.6 53.07,64.6" fill="#888"/>
+<text xml:space="preserve" x="200" y="72" font-family="Roboto, sans-serif" font-size="6.6" fill="#888" text-anchor="middle" font-weight="400">all three vertices outside the same plane</text>
+<rect x="8" y="92" width="584" height="122" rx="4" fill="#e5dff2" fill-opacity=".38" stroke="#8f7bbd" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="586" y="102.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#8f7bbd" text-anchor="end" font-weight="700">clipper: only for triangles that cross a plane</text>
+<rect x="16" y="112" width="72" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="52" y="127.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_LOAD</text>
+<text xml:space="preserve" x="52" y="135.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">copy triangle</text>
+<rect x="98" y="112" width="72" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="134" y="127.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_PLANE</text>
+<text xml:space="preserve" x="134" y="135.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">next plane</text>
+<polyline points="88,129 98,129" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="98,129 93.4,130.93 93.4,127.07" fill="#8f7bbd"/>
+<rect x="180" y="112" width="72" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="216" y="127.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_DIST</text>
+<text xml:space="preserve" x="216" y="135.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">two distances</text>
+<polyline points="170,129 180,129" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="180,129 175.4,130.93 175.4,127.07" fill="#8f7bbd"/>
+<rect x="262" y="112" width="72" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="298" y="127.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_EMIT</text>
+<text xml:space="preserve" x="298" y="135.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">keep inside point</text>
+<polyline points="252,129 262,129" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="262,129 257.4,130.93 257.4,127.07" fill="#8f7bbd"/>
+<rect x="344" y="112" width="72" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="380" y="127.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_DIV</text>
+<text xml:space="preserve" x="380" y="135.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">17 clocks</text>
+<polyline points="334,129 344,129" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="344,129 339.4,130.93 339.4,127.07" fill="#8f7bbd"/>
+<rect x="426" y="112" width="72" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="462" y="127.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_LERP</text>
+<text xml:space="preserve" x="462" y="135.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">cut point</text>
+<polyline points="416,129 426,129" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="426,129 421.4,130.93 421.4,127.07" fill="#8f7bbd"/>
+<rect x="508" y="112" width="72" height="34" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="544" y="127.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_PUSH</text>
+<text xml:space="preserve" x="544" y="135.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">next edge</text>
+<polyline points="498,129 508,129" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="508,129 503.4,130.93 503.4,127.07" fill="#8f7bbd"/>
+<polyline points="447,60 447,84 52,84 52,112" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="52,112 50.07,107.4 53.93,107.4" fill="#8f7bbd"/>
+<text xml:space="preserve" x="420" y="81" font-family="Roboto, sans-serif" font-size="6.6" fill="#8f7bbd" text-anchor="middle" font-weight="400">crosses a plane</text>
+<polyline points="544,146 544,156 216,156 216,146" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="216,146 217.93,150.6 214.07,150.6" fill="#8f7bbd"/>
+<text xml:space="preserve" x="400" y="153" font-family="Roboto, sans-serif" font-size="6.6" fill="#8f7bbd" text-anchor="middle" font-weight="400">next edge</text>
+<polyline points="560,146 560,166 134,166 134,146" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="134,146 135.93,150.6 132.07,150.6" fill="#8f7bbd"/>
+<text xml:space="preserve" x="400" y="174" font-family="Roboto, sans-serif" font-size="6.6" fill="#8f7bbd" text-anchor="middle" font-weight="400">plane done</text>
+<rect x="16" y="178" width="102" height="30" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="67" y="191.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_PROJ / C_PWAIT</text>
+<text xml:space="preserve" x="67" y="199.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">project each corner</text>
+<rect x="132" y="178" width="102" height="30" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="183" y="191.03" font-family="Roboto, sans-serif" font-size="7.6" fill="#3c2b66" text-anchor="middle" font-weight="700">C_FAN</text>
+<text xml:space="preserve" x="183" y="199.77" font-family="Roboto, sans-serif" font-size="6" fill="#444" text-anchor="middle" font-weight="400">n - 2 triangles</text>
+<polyline points="110,146 110,178" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="110,178 108.07,173.4 111.93,173.4" fill="#8f7bbd"/>
+<polyline points="118,193 132,193" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="132,193 127.4,194.93 127.4,191.07" fill="#8f7bbd"/>
+<polyline points="234,193 580,193 580,60" fill="none" stroke="#8f7bbd" stroke-width="1.0"/>
+<polygon points="580,60 581.93,64.6 578.07,64.6" fill="#8f7bbd"/>
+<text xml:space="preserve" x="420" y="189" font-family="Roboto, sans-serif" font-size="6.6" fill="#8f7bbd" text-anchor="middle" font-weight="400">to setup</text>
+<text xml:space="preserve" x="300" y="232" font-family="Roboto, sans-serif" font-size="7.4" fill="#333333" text-anchor="middle" font-weight="400">lit = material x (ambient + sun x max(n . l, 0));  facing away: material x ambient x (1 - |n . l| / 2)</text>
+<text xml:space="preserve" x="300" y="246" font-family="Roboto, sans-serif" font-size="7" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">n . l uses the light direction in object space, computed by the CPU once per draw call</text>
+</svg>

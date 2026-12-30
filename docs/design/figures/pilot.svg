@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" width="600" height="176">
+<rect width="600" height="176" fill="#f6f6f6"/>
+<rect x="12" y="20" width="126" height="60" rx="2" fill="#dcf0dc" stroke="#63aa70" stroke-width="0.8"/>
+<text xml:space="preserve" x="75" y="43.49" font-family="Roboto, sans-serif" font-size="8.2" fill="#1f5a2b" text-anchor="middle" font-weight="700">look ahead</text>
+<text xml:space="preserve" x="75" y="52.93" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">bend 0.22 s ahead</text>
+<text xml:space="preserve" x="75" y="61.65" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">line and bend 0.65 s ahead</text>
+<rect x="12" y="100" width="126" height="56" rx="2" fill="#dcf0dc" stroke="#63aa70" stroke-width="0.8"/>
+<text xml:space="preserve" x="75" y="121.49" font-family="Roboto, sans-serif" font-size="8.2" fill="#1f5a2b" text-anchor="middle" font-weight="700">ships in front</text>
+<text xml:space="preserve" x="75" y="130.93" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">within 22 m and 5 m:</text>
+<text xml:space="preserve" x="75" y="139.65" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">aim 6.5 m beside them</text>
+<rect x="178" y="52" width="116" height="72" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="236" y="77.13" font-family="Roboto, sans-serif" font-size="8.2" fill="#1f3d6b" text-anchor="middle" font-weight="700">wanted lane</text>
+<text xml:space="preserve" x="236" y="86.58" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">racing line + habit</text>
+<text xml:space="preserve" x="236" y="95.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">(each pilot has its own)</text>
+<text xml:space="preserve" x="236" y="104" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">limited to 9.5 m</text>
+<polyline points="138,50 158,50 158,76 178,76" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="178,76 173.4,77.93 173.4,74.07" fill="#333333"/>
+<polyline points="138,128 158,128 158,100 178,100" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="178,100 173.4,101.93 173.4,98.07" fill="#333333"/>
+<rect x="334" y="12" width="252" height="42" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="460" y="30.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#6b1b33" text-anchor="middle" font-weight="700">steer</text>
+<text xml:space="preserve" x="460" y="40.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">bend feed-forward + 0.13 x lane error - 2.4 x yaw - 0.03 x vx</text>
+<rect x="334" y="66" width="252" height="42" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="460" y="84.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#6b1b33" text-anchor="middle" font-weight="700">thrust</text>
+<text xml:space="preserve" x="460" y="94.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">skill - 9 x bend; ahead of the player: less, behind: more</text>
+<rect x="334" y="120" width="252" height="42" rx="2" fill="#f7dce3" stroke="#c4506f" stroke-width="0.8"/>
+<text xml:space="preserve" x="460" y="138.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#6b1b33" text-anchor="middle" font-weight="700">turbo</text>
+<text xml:space="preserve" x="460" y="148.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">charge above 30 % and an almost straight road</text>
+<polyline points="294,88 314,88 314,33 334,33" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="334,33 329.4,34.93 329.4,31.07" fill="#333333"/>
+<polyline points="294,88 314,88 314,87 334,87" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="334,87 329.4,88.93 329.4,85.07" fill="#333333"/>
+<polyline points="294,88 314,88 314,141 334,141" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="334,141 329.4,142.93 329.4,139.07" fill="#333333"/>
+</svg>

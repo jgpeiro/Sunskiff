@@ -1,0 +1,9 @@
+This document describes the detailed design of **Sunskiff**, an original anti-gravity racing game, and of the console it runs on: a PicoRV32 processor, a tile-based 3D graphics unit in Verilog, a VGA output and a gamepad input for an FPGA. It is written from the source tree of the project (RTL, firmware, asset tools, test benches) and covers the system, the processor, every unit of the graphics pipeline, the assets, the game itself, the verification and the FPGA implementation.
+
+Block diagrams are drawn from the RTL. The timing diagrams are not hand drawn: they are windows of a clock-by-clock trace of the unmodified RTL, running the real firmware in a Verilator simulation of the complete console (listed in {S:traces}). The only exception is the serial protocol of the gamepad, which is drawn from the RTL of its driver. Charts of the race use numbers printed by the bit-exact C model of the graphics unit; the pictures of the game and of its parts come from the same model or from the VGA pins of the simulated console.
+
+Figures for area are estimates of Yosys before place and route. The design has not run on a real FPGA yet; {S:fpga} says what is missing.
+
+::html <div class="kv"><b>Project</b><span>Sunskiff: rtl, sw, tools, sim, web, assets, docs</span><b>Hardware</b><span>PicoRV32 (RV32IM), own 3D GPU, AXI4 and AXI4-Lite buses</span><b>Target</b><span>mid-size FPGA such as AMD Artix-7 XC7A200T with DDR memory</span><b>Clocks</b><span>system 100 MHz, pixels 25 MHz</span><b>Output</b><span>640 x 480 at 60 Hz, 30 new pictures per second</span><b>Third party</b><span>picorv32.v (ISC), hvsync_generator.v, gamepad_pmod.v (Apache-2.0)</span><b>Document date</b><span>30 December 2026</span></div>
+
+::note Sunskiff is an original work: its name, ships, teams, brands, circuit, city, colours and screen layout were made for this project. All teams and companies on the billboards are invented.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250">
+<rect width="600" height="250" fill="#f6f6f6"/>
+<rect x="8" y="8" width="584" height="70" rx="4" fill="#f8e9bd" fill-opacity=".38" stroke="#c9a23c" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="14" y="18.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#c9a23c" text-anchor="start" font-weight="700">make assets, make firmware</text>
+<rect x="8" y="88" width="584" height="70" rx="4" fill="#dcf0dc" fill-opacity=".38" stroke="#63aa70" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="14" y="98.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#63aa70" text-anchor="start" font-weight="700">make test, gpu, soc, web</text>
+<rect x="8" y="168" width="584" height="74" rx="4" fill="#fce3c9" fill-opacity=".38" stroke="#dc8b40" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="14" y="178.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#dc8b40" text-anchor="start" font-weight="700">FPGA</text>
+<rect x="20" y="26" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="83" y="44.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">tools/*.py</text>
+<text xml:space="preserve" x="83" y="54.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">3D models</text>
+<rect x="164" y="26" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="227" y="44.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">build_assets.py</text>
+<text xml:space="preserve" x="227" y="54.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">meshes, tables</text>
+<polyline points="146,47 164,47" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="164,47 159.4,48.93 159.4,45.07" fill="#333333"/>
+<rect x="308" y="26" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="371" y="44.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">riscv64 gcc</text>
+<text xml:space="preserve" x="371" y="54.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">rv32im, -O2</text>
+<polyline points="290,47 308,47" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="308,47 303.4,48.93 303.4,45.07" fill="#333333"/>
+<rect x="452" y="26" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="515" y="44.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">firmware.hex</text>
+<text xml:space="preserve" x="515" y="54.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">41 KB</text>
+<polyline points="434,47 452,47" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="452,47 447.4,48.93 447.4,45.07" fill="#333333"/>
+<rect x="20" y="106" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="83" y="124.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">Icarus Verilog</text>
+<text xml:space="preserve" x="83" y="134.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">unit benches</text>
+<rect x="164" y="106" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="227" y="124.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">Verilator</text>
+<text xml:space="preserve" x="227" y="134.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">GPU and console</text>
+<rect x="308" y="106" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="371" y="124.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">gcc</text>
+<text xml:space="preserve" x="371" y="134.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">game rules, PC build</text>
+<rect x="452" y="106" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="515" y="124.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">clang wasm32</text>
+<text xml:space="preserve" x="515" y="134.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">browser version</text>
+<rect x="20" y="186" width="126" height="42" rx="2" fill="#ffffff" stroke="#8a8a8a" stroke-width="0.8"/>
+<text xml:space="preserve" x="83" y="204.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">Yosys</text>
+<text xml:space="preserve" x="83" y="214.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">size estimate: done</text>
+<rect x="164" y="186" width="126" height="42" rx="2" fill="#e9e9e9" stroke="#9a9a9a" stroke-width="0.8"/>
+<text xml:space="preserve" x="227" y="204.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">place and route</text>
+<text xml:space="preserve" x="227" y="214.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">still to do</text>
+<polyline points="146,207 164,207" fill="none" stroke="#999" stroke-width="1.0" stroke-dasharray="3 2"/>
+<polygon points="164,207 159.4,208.93 159.4,205.07" fill="#999"/>
+<rect x="308" y="186" width="126" height="42" rx="2" fill="#e9e9e9" stroke="#9a9a9a" stroke-width="0.8"/>
+<text xml:space="preserve" x="371" y="204.85" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">board top level</text>
+<text xml:space="preserve" x="371" y="214.29" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">clock, DDR controller</text>
+<polyline points="290,207 308,207" fill="none" stroke="#999" stroke-width="1.0" stroke-dasharray="3 2"/>
+<polygon points="308,207 303.4,208.93 303.4,205.07" fill="#999"/>
+<rect x="452" y="186" width="126" height="42" rx="2" fill="#e9e9e9" stroke="#9a9a9a" stroke-width="0.8"/>
+<text xml:space="preserve" x="515" y="209.95" font-family="Roboto, sans-serif" font-size="8.2" fill="#333333" text-anchor="middle" font-weight="700">bitstream</text>
+<polyline points="434,207 452,207" fill="none" stroke="#999" stroke-width="1.0" stroke-dasharray="3 2"/>
+<polygon points="452,207 447.4,208.93 447.4,205.07" fill="#999"/>
+</svg>

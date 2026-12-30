@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" width="600" height="252">
+<rect width="600" height="252" fill="#f6f6f6"/>
+<rect x="8" y="8" width="270" height="236" rx="4" fill="#dbe5f4" fill-opacity=".38" stroke="#6f90c4" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="14" y="18.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#6f90c4" text-anchor="start" font-weight="700">stage A: 4 clocks</text>
+<rect x="290" y="8" width="302" height="236" rx="4" fill="#fce3c9" fill-opacity=".38" stroke="#dc8b40" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="586" y="18.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#dc8b40" text-anchor="end" font-weight="700">stage B: 2 or 27 clocks</text>
+<rect x="18" y="40" width="66" height="60" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="51" y="63.27" font-family="Roboto, sans-serif" font-size="7.6" fill="#1f3d6b" text-anchor="middle" font-weight="700">vertex word</text>
+<text xml:space="preserve" x="51" y="72.63" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">x, y, z 16 b</text>
+<text xml:space="preserve" x="51" y="81.35" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">a 8 b</text>
+<rect x="108" y="34" width="76" height="72" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="146" y="54.63" font-family="Roboto, sans-serif" font-size="7.8" fill="#1f3d6b" text-anchor="middle" font-weight="700">3 multipliers</text>
+<text xml:space="preserve" x="146" y="64.02" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">18 x 16 bit</text>
+<text xml:space="preserve" x="146" y="72.73" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">one matrix</text>
+<text xml:space="preserve" x="146" y="81.45" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">column per</text>
+<text xml:space="preserve" x="146" y="90.16" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">clock</text>
+<rect x="206" y="34" width="62" height="72" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="237" y="58.59" font-family="Roboto, sans-serif" font-size="7.8" fill="#1f3d6b" text-anchor="middle" font-weight="700">3 sums</text>
+<text xml:space="preserve" x="237" y="68.19" font-family="'Roboto Mono', monospace" font-size="6.3919999999999995" fill="#444" text-anchor="middle" font-weight="400">acc</text>
+<text xml:space="preserve" x="237" y="77.16" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">&gt;&gt;&gt; 10</text>
+<text xml:space="preserve" x="237" y="86.14" font-family="Roboto, sans-serif" font-size="6.8" fill="#444" text-anchor="middle" font-weight="400">+ T</text>
+<rect x="108" y="140" width="76" height="46" rx="2" fill="#f8e9bd" stroke="#c9a23c" stroke-width="0.8"/>
+<text xml:space="preserve" x="146" y="156.54" font-family="Roboto, sans-serif" font-size="7.6" fill="#5f4a10" text-anchor="middle" font-weight="700">matrix M</text>
+<text xml:space="preserve" x="146" y="165.69" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">9 x 18 bit</text>
+<text xml:space="preserve" x="146" y="174.14" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">14 fraction bits</text>
+<rect x="206" y="140" width="62" height="46" rx="2" fill="#f8e9bd" stroke="#c9a23c" stroke-width="0.8"/>
+<text xml:space="preserve" x="237" y="156.8" font-family="Roboto, sans-serif" font-size="7.6" fill="#5f4a10" text-anchor="middle" font-weight="700">T</text>
+<text xml:space="preserve" x="237" y="165.75" font-family="Roboto, sans-serif" font-size="6.2" fill="#444" text-anchor="middle" font-weight="400">3 x 32 bit</text>
+<text xml:space="preserve" x="237" y="173.93" font-family="Roboto, sans-serif" font-size="6.2" fill="#444" text-anchor="middle" font-weight="400">12 fraction b.</text>
+<polyline points="84,70 108,70" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="108,70 103.4,71.93 103.4,68.07" fill="#333333"/>
+<polyline points="184,70 206,70" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="206,70 201.4,71.93 201.4,68.07" fill="#333333"/>
+<polyline points="146,140 146,106" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="146,106 147.93,110.6 144.07,110.6" fill="#333333"/>
+<polyline points="237,140 237,106" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="237,106 238.93,110.6 235.07,110.6" fill="#333333"/>
+<rect x="300" y="34" width="84" height="72" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="342" y="54.63" font-family="Roboto, sans-serif" font-size="7.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">outcode</text>
+<text xml:space="preserve" x="342" y="64.02" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">z &lt; 0.5 m</text>
+<text xml:space="preserve" x="342" y="72.73" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">|x| &gt; 2z</text>
+<text xml:space="preserve" x="342" y="81.45" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">|y| &gt; 2z</text>
+<text xml:space="preserve" x="342" y="90.16" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">5 bits</text>
+<polyline points="268,70 300,70" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="300,70 295.4,71.93 295.4,68.07" fill="#333333"/>
+<text xml:space="preserve" x="284" y="66" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">x y z</text>
+<rect x="410" y="34" width="92" height="72" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="456" y="55.43" font-family="Roboto, sans-serif" font-size="7.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">gpu_project</text>
+<text xml:space="preserve" x="456" y="64.5" font-family="Roboto, sans-serif" font-size="6.3" fill="#444" text-anchor="middle" font-weight="400">3 dividers in parallel</text>
+<text xml:space="preserve" x="456" y="72.82" font-family="Roboto, sans-serif" font-size="6.3" fill="#444" text-anchor="middle" font-weight="400">x*10240/z, y*10240/z</text>
+<text xml:space="preserve" x="456" y="81.14" font-family="Roboto, sans-serif" font-size="6.3" fill="#444" text-anchor="middle" font-weight="400">2^34 / z</text>
+<text xml:space="preserve" x="456" y="89.45" font-family="Roboto, sans-serif" font-size="6.3" fill="#444" text-anchor="middle" font-weight="400">24 quotient bits</text>
+<polyline points="384,70 410,70" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="410,70 405.4,71.93 405.4,68.07" fill="#dc8b40"/>
+<text xml:space="preserve" x="397" y="66" font-family="Roboto, sans-serif" font-size="6" fill="#dc8b40" text-anchor="middle" font-weight="400">inside</text>
+<rect x="526" y="34" width="58" height="72" rx="2" fill="#f8e9bd" stroke="#c9a23c" stroke-width="0.8"/>
+<text xml:space="preserve" x="555" y="63.35" font-family="Roboto, sans-serif" font-size="7.8" fill="#5f4a10" text-anchor="middle" font-weight="700">vertex</text>
+<text xml:space="preserve" x="555" y="72.73" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">memory</text>
+<text xml:space="preserve" x="555" y="81.45" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">256 x 153</text>
+<polyline points="502,70 526,70" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="526,70 521.4,71.93 521.4,68.07" fill="#dc8b40"/>
+<polyline points="342,106 342,130 555,130 555,106" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="555,106 556.93,110.6 553.07,110.6" fill="#333333"/>
+<text xml:space="preserve" x="448" y="126" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">outside or flat mesh: stored without division</text>
+<text xml:space="preserve" x="300" y="158" font-family="Roboto, sans-serif" font-size="7.4" fill="#333333" text-anchor="start" font-weight="700">stored word</text>
+<rect x="300" y="164" width="44" height="14" rx="0" fill="#ffe1e1" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="322" y="173.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">outcode 5</text>
+<rect x="344" y="164" width="44" height="14" rx="0" fill="#ffefd0" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="366" y="173.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">zi 24</text>
+<rect x="388" y="164" width="36" height="14" rx="0" fill="#e0ffe0" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="406" y="173.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">sy 16</text>
+<rect x="424" y="164" width="36" height="14" rx="0" fill="#e0ffe0" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="442" y="173.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">sx 16</text>
+<rect x="460" y="164" width="26" height="14" rx="0" fill="#dffffb" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="473" y="173.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">a 8</text>
+<rect x="486" y="164" width="98" height="14" rx="0" fill="#e4e8ff" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="535" y="173.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">z y x 3 x 28</text>
+<text xml:space="preserve" x="300" y="198" font-family="Roboto, sans-serif" font-size="6.8" fill="#555" text-anchor="start" font-weight="400">flat meshes: sx = view x / 128, sy = view y / 128, zi = 2^23</text>
+<text xml:space="preserve" x="300" y="209" font-family="Roboto, sans-serif" font-size="6.8" fill="#555" text-anchor="start" font-weight="400">view space: +x right, +y up, +z forward, metres with 12 fraction bits</text>
+</svg>

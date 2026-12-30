@@ -1,0 +1,92 @@
+# Firmware {#firmware}
+
+The game is written in C without a C library and without floating point.
+
+## Structure
+
+::fig layers | Modules of the game and the three hardware layers below them
+
+`hal.h` declares seven functions: initialise, send a command word, write external memory, present a picture, read the gamepad, telemetry and console. Everything above it is the same on the console, on a PC and in the browser ({F:layers}).
+
+::table modules [18 82] | The modules
+Module | Responsibility
+`game.c` | states, frame loop, mapping of buttons to controls, telemetry
+`race.c` | ship physics, computer pilots, contacts, laps, ranking; no hardware access
+`track.c` | position and directions of the road at any distance from the start
+`camera.c` | chase camera and the orbit camera of the title
+`scene.c` | visibility, draw calls for world, ships, shadows, trails, jets, streaks
+`hud.c` | vector display
+`gfx.c` | matrices, light directions, command packets
+`fixmath.c` | 16.16 products, sine table, square root, vectors
+
+## Memory layout
+
+::fig firmware_map | Use of the firmware memory
+
+`start.S` sets the stack pointer, clears `.bss` and calls `main`. There is no heap. Tables are generated from the assets: circuit nodes (13 KB), scenery (5 KB), mesh list and materials (4 KB).
+
+## The frame loop {#loop}
+
+::fig loop | One round of the frame loop
+
+Drawing comes before the next game step ({F:loop}). As soon as END is sent, the GPU draws the tiles by itself, and the processor uses that time for the physics. The time step is fixed: one picture is 1/30 s of race time, which makes every race repeatable.
+
+::fig statem | States of the game
+
+Without a gamepad the game stays in the title state and shows a race driven by the autopilot. The camera changes every ten seconds between an orbit around the ship and the chase view.
+
+## Ship physics {#physics}
+
+A ship lives in road coordinates: distance along the centre line, lateral offset, and the angle between hull and road ({F:physics}). This makes collisions with the barriers a comparison and lets the road have any shape in space.
+
+::fig physics | Road coordinates and the steps of the ship model
+
+The feeling of drifting comes from two delays. The hull turns first; the lateral speed follows with a time constant of about 0.2 s. At full speed the tightest bend needs more than the normal steering can hold at the edge of the lane, so the pilot must brake on one side, lift, or take the racing line.
+
+::fig speed | Speed and bend in the second lap of the button-driven test driver
+
+::fig lane | The same lap: lateral position compared with the racing line. The driver touches the barrier once, in the tightest bend
+
+::table physics-const [40 30 30] | Constants of the ship model (race.c)
+Quantity | Value | Name
+full speed, with turbo | 105, 140 m/s | `VMAX`, `VTURBO`
+turning rate, extra per air brake | 1.20, 0.75 rad/s | `YAW_RATE`, `BRAKE_YAW`
+largest angle to the road | 0.55 rad | -
+turbo use | 30 % of the charge per second | -
+boost plate | + 35 % charge, 0.8 s push | `kick`
+reach of the ship centre | 11 m | `TRACK_HALF`
+time step | 1/30 s | `DT`
+
+## Computer pilots {#pilots}
+
+The five rivals fly with the same ship model as the player. `race_pilot()` looks at the race and returns the same controls that the gamepad would give ({F:pilot}).
+
+::fig pilot | How a computer pilot decides
+
+Each pilot has a skill (0.94 to 0.99 of full thrust) and a habit, a preferred distance from the racing line, so the field does not drive in one row. A rival behind the player gets up to 13 % more thrust and one ahead up to 6 % less; this keeps the race open. Contacts between ships push them apart sideways and move speed from the ship behind to the one in front.
+
+## Camera
+
+::fig camera | Chase camera: distances and field of view
+
+The camera follows the ship sideways with a delay, leans into bends, and moves back while the view widens with speed ({F:camera}). The width of the view needs no support in hardware: the first two rows of every matrix are multiplied by the zoom.
+
+## Scene {#scene}
+
+`scene.c` tests every road piece and every object with a bounding sphere against the view and a distance limit. Of 90 road pieces and 218 objects, 148 to 292 draw calls per picture remain, including the display. Road pieces beyond 120 m use the simple mesh. Buildings end at 520 m, low quarters at 280 m; behind them the painted skyline continues the city.
+
+The light direction is rotated into the space of every object once, which saves the GPU from transforming normals.
+
+### Light trails {#trails}
+
+::fig trail | A light trail: a ribbon that is rebuilt every picture
+
+The trails of the rivals are the only geometry made by the processor ({F:trail}). They follow the real path of the engine, so they show where a rival has steered.
+
+## Display {#hud}
+
+::fig hud | Layout of the display
+
+The display uses the same pipeline as the world, with flat meshes and slanted letters ({F:hud}). The font is a set of strokes on a 4 x 6 grid with one cut corner per letter, made for this game. The speed fan is one mesh with 20 materials; the firmware lights a blade by changing its colour.
+
+::fig screens [images/title.png, images/results.png] | Title screen with the orbit camera, and the results

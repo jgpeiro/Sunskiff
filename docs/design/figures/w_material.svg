@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 72" width="600" height="72">
+<rect x="2" y="11" width="129" height="13" rx="0" fill="#ffefd0" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="11" x2="18.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="22.4" x2="18.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="11" x2="34.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="22.4" x2="34.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="11" x2="50.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="22.4" x2="50.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="11" x2="66.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="22.4" x2="66.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="11" x2="82.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="22.4" x2="82.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="11" x2="98.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="22.4" x2="98.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="11" x2="114.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="22.4" x2="114.88" y2="24" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="66.5" y="20" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">opacity</text>
+<text xml:space="preserve" x="10.06" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">31</text>
+<text xml:space="preserve" x="122.94" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">24</text>
+<rect x="131" y="11" width="129" height="13" rx="0" fill="#ffe1e1" stroke="#222" stroke-width="0.9"/>
+<line x1="147.12" y1="11" x2="147.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="22.4" x2="147.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="11" x2="163.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="22.4" x2="163.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="11" x2="179.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="22.4" x2="179.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="11" x2="195.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="22.4" x2="195.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="11" x2="211.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="22.4" x2="211.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="11" x2="227.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="22.4" x2="227.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="11" x2="243.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="22.4" x2="243.88" y2="24" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="195.5" y="20" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">red</text>
+<text xml:space="preserve" x="139.06" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">23</text>
+<text xml:space="preserve" x="251.94" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">16</text>
+<rect x="260" y="11" width="129" height="13" rx="0" fill="#e0ffe0" stroke="#222" stroke-width="0.9"/>
+<line x1="276.12" y1="11" x2="276.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="22.4" x2="276.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="11" x2="292.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="22.4" x2="292.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="11" x2="308.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="22.4" x2="308.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="11" x2="324.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="22.4" x2="324.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="11" x2="340.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="22.4" x2="340.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="11" x2="356.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="22.4" x2="356.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="11" x2="372.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="22.4" x2="372.88" y2="24" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="324.5" y="20" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">green</text>
+<text xml:space="preserve" x="268.06" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">15</text>
+<text xml:space="preserve" x="380.94" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">8</text>
+<rect x="389" y="11" width="129" height="13" rx="0" fill="#e4e8ff" stroke="#222" stroke-width="0.9"/>
+<line x1="405.12" y1="11" x2="405.12" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="405.12" y1="22.4" x2="405.12" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="11" x2="421.25" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="421.25" y1="22.4" x2="421.25" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="11" x2="437.38" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="437.38" y1="22.4" x2="437.38" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="11" x2="453.5" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="453.5" y1="22.4" x2="453.5" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="11" x2="469.62" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="469.62" y1="22.4" x2="469.62" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="11" x2="485.75" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="485.75" y1="22.4" x2="485.75" y2="24" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="11" x2="501.88" y2="12.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="22.4" x2="501.88" y2="24" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="453.5" y="20" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">blue</text>
+<text xml:space="preserve" x="397.06" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">7</text>
+<text xml:space="preserve" x="509.94" y="8.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">0</text>
+<text xml:space="preserve" x="260" y="32" font-family="Roboto, sans-serif" font-size="6.2" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">payload word 0</text>
+<rect x="2" y="44" width="403.12" height="13" rx="0" fill="#fff" stroke="#222" stroke-width="0.9"/>
+<line x1="18.12" y1="44" x2="18.12" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="18.12" y1="55.4" x2="18.12" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="44" x2="34.25" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="34.25" y1="55.4" x2="34.25" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="44" x2="50.38" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="50.38" y1="55.4" x2="50.38" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="44" x2="66.5" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="66.5" y1="55.4" x2="66.5" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="44" x2="82.62" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="82.62" y1="55.4" x2="82.62" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="44" x2="98.75" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="98.75" y1="55.4" x2="98.75" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="44" x2="114.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="114.88" y1="55.4" x2="114.88" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="44" x2="131" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="131" y1="55.4" x2="131" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="44" x2="147.12" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="147.12" y1="55.4" x2="147.12" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="44" x2="163.25" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="163.25" y1="55.4" x2="163.25" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="44" x2="179.38" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="179.38" y1="55.4" x2="179.38" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="44" x2="195.5" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="195.5" y1="55.4" x2="195.5" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="44" x2="211.62" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="211.62" y1="55.4" x2="211.62" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="44" x2="227.75" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="227.75" y1="55.4" x2="227.75" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="44" x2="243.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="243.88" y1="55.4" x2="243.88" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="260" y1="44" x2="260" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="260" y1="55.4" x2="260" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="44" x2="276.12" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="276.12" y1="55.4" x2="276.12" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="44" x2="292.25" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="292.25" y1="55.4" x2="292.25" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="44" x2="308.38" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="308.38" y1="55.4" x2="308.38" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="44" x2="324.5" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="324.5" y1="55.4" x2="324.5" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="44" x2="340.62" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="340.62" y1="55.4" x2="340.62" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="44" x2="356.75" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="356.75" y1="55.4" x2="356.75" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="44" x2="372.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="372.88" y1="55.4" x2="372.88" y2="57" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="44" x2="389" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="389" y1="55.4" x2="389" y2="57" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="203.56" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">-</text>
+<text xml:space="preserve" x="10.06" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">31</text>
+<text xml:space="preserve" x="397.06" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">7</text>
+<rect x="405.12" y="44" width="16.12" height="13" rx="0" fill="#f7e0ff" stroke="#222" stroke-width="0.9"/>
+<text xml:space="preserve" x="413.19" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">NOZ</text>
+<text xml:space="preserve" x="413.19" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">6</text>
+<rect x="421.25" y="44" width="16.12" height="13" rx="0" fill="#f7e0ff" stroke="#222" stroke-width="0.9"/>
+<text xml:space="preserve" x="429.31" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.05" fill="#222" text-anchor="middle" font-weight="400">DECAL</text>
+<text xml:space="preserve" x="429.31" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">5</text>
+<rect x="437.38" y="44" width="16.12" height="13" rx="0" fill="#f7e0ff" stroke="#222" stroke-width="0.9"/>
+<text xml:space="preserve" x="445.44" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.05" fill="#222" text-anchor="middle" font-weight="400">NOFOG</text>
+<text xml:space="preserve" x="445.44" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">4</text>
+<rect x="453.5" y="44" width="16.12" height="13" rx="0" fill="#f7e0ff" stroke="#222" stroke-width="0.9"/>
+<text xml:space="preserve" x="461.56" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.05" fill="#222" text-anchor="middle" font-weight="400">2SIDE</text>
+<text xml:space="preserve" x="461.56" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">3</text>
+<rect x="469.62" y="44" width="16.12" height="13" rx="0" fill="#f7e0ff" stroke="#222" stroke-width="0.9"/>
+<text xml:space="preserve" x="477.69" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.05" fill="#222" text-anchor="middle" font-weight="400">UNLIT</text>
+<text xml:space="preserve" x="477.69" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">2</text>
+<rect x="485.75" y="44" width="32.25" height="13" rx="0" fill="#dffffb" stroke="#222" stroke-width="0.9"/>
+<line x1="501.88" y1="44" x2="501.88" y2="45.6" stroke="#222" stroke-width=".8"/>
+<line x1="501.88" y1="55.4" x2="501.88" y2="57" stroke="#222" stroke-width=".8"/>
+<text xml:space="preserve" x="501.88" y="53" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">blend</text>
+<text xml:space="preserve" x="493.81" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">1</text>
+<text xml:space="preserve" x="509.94" y="41.5" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6" fill="#222" text-anchor="middle" font-weight="400">0</text>
+<text xml:space="preserve" x="260" y="65" font-family="Roboto, sans-serif" font-size="6.2" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">payload word 1</text>
+</svg>

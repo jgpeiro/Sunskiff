@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 116" width="600" height="116">
+<rect width="600" height="116" fill="#f6f6f6"/>
+<rect x="128" y="18" width="364" height="76" rx="4" fill="#d7efed" fill-opacity=".38" stroke="#57a9a2" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="134" y="28.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#57a9a2" text-anchor="start" font-weight="700">gamepad_pmod_driver (BIT_WIDTH = 12)</text>
+<rect x="12" y="34" width="96" height="50" rx="2" fill="#e9e9e9" stroke="#9a9a9a" stroke-width="0.8"/>
+<text xml:space="preserve" x="60" y="52.29" font-family="Roboto, sans-serif" font-size="8" fill="#333333" text-anchor="middle" font-weight="700">Pmod pins</text>
+<text xml:space="preserve" x="60" y="61.8" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">data, clock,</text>
+<text xml:space="preserve" x="60" y="70.65" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">latch</text>
+<rect x="136" y="34" width="100" height="50" rx="2" fill="#d7efed" stroke="#57a9a2" stroke-width="0.8"/>
+<text xml:space="preserve" x="186" y="56.56" font-family="Roboto, sans-serif" font-size="7.6" fill="#145a54" text-anchor="middle" font-weight="700">2-flop synchroniser</text>
+<text xml:space="preserve" x="186" y="66.03" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">one per pin</text>
+<rect x="264" y="34" width="104" height="50" rx="2" fill="#d7efed" stroke="#57a9a2" stroke-width="0.8"/>
+<text xml:space="preserve" x="316" y="52.21" font-family="Roboto, sans-serif" font-size="7.8" fill="#145a54" text-anchor="middle" font-weight="700">shift register</text>
+<text xml:space="preserve" x="316" y="61.7" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">12 bits, rising edge</text>
+<text xml:space="preserve" x="316" y="70.55" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">of the clock</text>
+<rect x="396" y="34" width="88" height="50" rx="2" fill="#d7efed" stroke="#57a9a2" stroke-width="0.8"/>
+<text xml:space="preserve" x="440" y="52.21" font-family="Roboto, sans-serif" font-size="7.8" fill="#145a54" text-anchor="middle" font-weight="700">data_reg</text>
+<text xml:space="preserve" x="440" y="61.7" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">loaded by the</text>
+<text xml:space="preserve" x="440" y="70.55" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">rising latch</text>
+<rect x="512" y="34" width="78" height="50" rx="2" fill="#dcf0dc" stroke="#63aa70" stroke-width="0.8"/>
+<text xml:space="preserve" x="551" y="52.21" font-family="Roboto, sans-serif" font-size="7.8" fill="#1f5a2b" text-anchor="middle" font-weight="700">PAD register</text>
+<text xml:space="preserve" x="551" y="61.7" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">present +</text>
+<text xml:space="preserve" x="551" y="70.55" font-family="Roboto, sans-serif" font-size="6.7" fill="#444" text-anchor="middle" font-weight="400">12 buttons</text>
+<polyline points="108,59 136,59" fill="none" stroke="#57a9a2" stroke-width="1.0"/>
+<polygon points="136,59 131.4,60.93 131.4,57.07" fill="#57a9a2"/>
+<polyline points="236,59 264,59" fill="none" stroke="#57a9a2" stroke-width="1.0"/>
+<polygon points="264,59 259.4,60.93 259.4,57.07" fill="#57a9a2"/>
+<polyline points="368,59 396,59" fill="none" stroke="#57a9a2" stroke-width="1.0"/>
+<polygon points="396,59 391.4,60.93 391.4,57.07" fill="#57a9a2"/>
+<polyline points="484,59 512,59" fill="none" stroke="#57a9a2" stroke-width="1.0"/>
+<polygon points="512,59 507.4,60.93 507.4,57.07" fill="#57a9a2"/>
+<text xml:space="preserve" x="300" y="104" font-family="Roboto, sans-serif" font-size="6.8" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">all ones means that no gamepad is connected: present = 0 and all buttons read 0</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 218" width="600" height="218">
+<rect width="600" height="218" fill="#f6f6f6"/>
+<rect x="10" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="42.5" y="43.15" font-family="Roboto, sans-serif" font-size="7.4" fill="#6e3b0c" text-anchor="middle" font-weight="700">DIFF</text>
+<text xml:space="preserve" x="42.5" y="51.56" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">differences to v0</text>
+<rect x="83.5" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="116" y="43.15" font-family="Roboto, sans-serif" font-size="7.4" fill="#6e3b0c" text-anchor="middle" font-weight="700">MUL</text>
+<text xml:space="preserve" x="116" y="51.56" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">area, bounding box</text>
+<polyline points="75,45 83.5,45" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="83.5,45 78.9,46.93 78.9,43.07" fill="#dc8b40"/>
+<rect x="157" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="189.5" y="43.15" font-family="Roboto, sans-serif" font-size="7.4" fill="#6e3b0c" text-anchor="middle" font-weight="700">AREA</text>
+<text xml:space="preserve" x="189.5" y="51.56" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">p1 - p2</text>
+<polyline points="148.5,45 157,45" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="157,45 152.4,46.93 152.4,43.07" fill="#dc8b40"/>
+<rect x="230.5" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="263" y="43.15" font-family="Roboto, sans-serif" font-size="7.4" fill="#6e3b0c" text-anchor="middle" font-weight="700">CULL</text>
+<text xml:space="preserve" x="263" y="51.56" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">drop or swap</text>
+<polyline points="222,45 230.5,45" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="230.5,45 225.9,46.93 225.9,43.07" fill="#dc8b40"/>
+<rect x="304" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="336.5" y="43.15" font-family="Roboto, sans-serif" font-size="7.4" fill="#6e3b0c" text-anchor="middle" font-weight="700">NUM x 5</text>
+<text xml:space="preserve" x="336.5" y="51.56" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">8 products</text>
+<polyline points="295.5,45 304,45" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="304,45 299.4,46.93 299.4,43.07" fill="#dc8b40"/>
+<rect x="377.5" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="410" y="43.15" font-family="Roboto, sans-serif" font-size="7.4" fill="#6e3b0c" text-anchor="middle" font-weight="700">WAIT</text>
+<text xml:space="preserve" x="410" y="51.56" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">4 dividers, 34 b</text>
+<polyline points="369,45 377.5,45" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="377.5,45 372.9,46.93 372.9,43.07" fill="#dc8b40"/>
+<rect x="451" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="483.5" y="42.72" font-family="Roboto, sans-serif" font-size="6.2" fill="#6e3b0c" text-anchor="middle" font-weight="700">PZ PZ2 PA PA2</text>
+<text xml:space="preserve" x="483.5" y="50.96" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">plane constants</text>
+<polyline points="442.5,45 451,45" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="451,45 446.4,46.93 446.4,43.07" fill="#dc8b40"/>
+<rect x="524.5" y="26" width="65" height="38" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="557" y="43.15" font-family="Roboto, sans-serif" font-size="7.4" fill="#6e3b0c" text-anchor="middle" font-weight="700">OUT</text>
+<text xml:space="preserve" x="557" y="51.56" font-family="Roboto, sans-serif" font-size="5.7" fill="#444" text-anchor="middle" font-weight="400">record</text>
+<polyline points="516,45 524.5,45" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="524.5,45 519.9,46.93 519.9,43.07" fill="#dc8b40"/>
+<polyline points="263,64 263,80 26,80 26,64" fill="none" stroke="#888" stroke-width="1.0" stroke-dasharray="3 2"/>
+<polygon points="26,64 27.93,68.6 24.07,68.6" fill="#888"/>
+<text xml:space="preserve" x="146" y="90" font-family="Roboto, sans-serif" font-size="6.6" fill="#888" text-anchor="middle" font-weight="400">back face, no area, no sample centre inside: dropped after 4 clocks</text>
+<rect x="290" y="72" width="214" height="34" rx="4" fill="#dbe5f4" fill-opacity=".38" stroke="#6f90c4" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="296" y="82.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#6f90c4" text-anchor="start" font-weight="700"></text>
+<text xml:space="preserve" x="397" y="84" font-family="Roboto, sans-serif" font-size="6.8" fill="#1f3d6b" text-anchor="middle" font-weight="400">beside the dividers: A, B, C of the three edges,</text>
+<text xml:space="preserve" x="397" y="95" font-family="Roboto, sans-serif" font-size="6.8" fill="#1f3d6b" text-anchor="middle" font-weight="400">one edge per two clocks, two multipliers</text>
+<text xml:space="preserve" x="16" y="122" font-family="Roboto, sans-serif" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="700">edge a to b</text>
+<text xml:space="preserve" x="80" y="122" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="start" font-weight="400">A = ya - yb    B = xb - xa    C = xa yb - xb ya + 8 (A + B) - (0 or 1: fill rule)</text>
+<text xml:space="preserve" x="16" y="138" font-family="Roboto, sans-serif" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="700">inside</text>
+<text xml:space="preserve" x="80" y="138" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="start" font-weight="400">16 (A i + B j) + C &gt;= 0  for sample (i, j)</text>
+<text xml:space="preserve" x="16" y="154" font-family="Roboto, sans-serif" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="700">gradient</text>
+<text xml:space="preserve" x="80" y="154" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="start" font-weight="400">Px = ((p1-p0)(y2-y0) - (p2-p0)(y1-y0)) 2^14 / area      Py likewise</text>
+<text xml:space="preserve" x="16" y="170" font-family="Roboto, sans-serif" font-size="7.4" fill="#c0335a" text-anchor="start" font-weight="700">plane</text>
+<text xml:space="preserve" x="80" y="170" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="start" font-weight="400">P(i,j) = P0 + Px i + Py j,  10 fraction bits,  for depth zi and vertex value a</text>
+<rect x="16" y="184" width="170" height="14" rx="0" fill="#ffe1e1" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="101" y="193.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">3 x {A 17, B 17, C 35}</text>
+<rect x="186" y="184" width="128" height="14" rx="0" fill="#ffefd0" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="250" y="193.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">Zx 35  Zy 35  Z0 40</text>
+<rect x="314" y="184" width="98" height="14" rx="0" fill="#e0ffe0" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="363" y="193.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">Ax 21  Ay 21  A0 28</text>
+<rect x="412" y="184" width="40" height="14" rx="0" fill="#dffffb" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="432" y="193.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">rgb 24</text>
+<rect x="452" y="184" width="38" height="14" rx="0" fill="#dffffb" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="471" y="193.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">opacity 8</text>
+<rect x="490" y="184" width="30" height="14" rx="0" fill="#f7e0ff" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="505" y="193.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">flags 5</text>
+<rect x="520" y="184" width="62" height="14" rx="0" fill="#e4e8ff" stroke="#333" stroke-width="0.8"/>
+<text xml:space="preserve" x="551" y="193.6" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.4" fill="#333333" text-anchor="middle" font-weight="400">box 42</text>
+<text xml:space="preserve" x="300" y="211" font-family="Roboto, sans-serif" font-size="6.8" fill="#666" text-anchor="middle" font-weight="400" font-style="italic">triangle record: 466 bits</text>
+</svg>

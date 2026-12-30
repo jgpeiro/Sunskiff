@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 218" width="600" height="218">
+<rect x="70" y="22" width="496" height="152.25" rx="0" fill="#efefef" stroke="#999" stroke-width="0.8"/>
+<rect x="70" y="22" width="396.8" height="139.2" rx="0" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="268.4" y="90.15" font-family="Roboto, sans-serif" font-size="9" fill="#6e3b0c" text-anchor="middle" font-weight="700">visible picture 640 x 480</text>
+<text xml:space="preserve" x="268.4" y="98.85" font-family="Roboto, sans-serif" font-size="7" fill="#555" text-anchor="middle" font-weight="400">line v is shown while line v + 1 is fetched</text>
+<rect x="476.72" y="22" width="59.52" height="152.25" rx="0" fill="#d9d9d9" stroke="#999" stroke-width="0.8"/>
+<rect x="70" y="164.1" width="496" height="1" rx="0" fill="#777" stroke="#777" stroke-width="0.8"/>
+<text xml:space="preserve" x="506.48" y="91.6" font-family="Roboto, sans-serif" font-size="7.4" fill="#333333" text-anchor="middle" font-weight="400" transform="rotate(-90 506.48 91.6)">hsync</text>
+<text xml:space="preserve" x="70" y="17" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">0</text>
+<text xml:space="preserve" x="460.8" y="17" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">640</text>
+<text xml:space="preserve" x="482.72" y="17" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">656</text>
+<text xml:space="preserve" x="536.24" y="17" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">752</text>
+<text xml:space="preserve" x="565.38" y="17" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="middle" font-weight="400">799</text>
+<text xml:space="preserve" x="64" y="24.5" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">0</text>
+<text xml:space="preserve" x="64" y="163.7" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">480</text>
+<text xml:space="preserve" x="64" y="176.46" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="end" font-weight="400">524</text>
+<text xml:space="preserve" x="64" y="170.26" font-family="Roboto, sans-serif" font-size="6" fill="#333333" text-anchor="start" font-weight="400"></text>
+<polyline points="74.96,117.7 74.96,107.84" fill="none" stroke="#c0335a" stroke-width="1.0"/>
+<polygon points="74.96,107.84 76.89,112.44 73.03,112.44" fill="#c0335a"/>
+<text xml:space="preserve" x="77.44" y="119.15" font-family="Roboto, sans-serif" font-size="6.8" fill="#c0335a" text-anchor="start" font-weight="400">hpos = 8: request for the next line (line_tgl)</text>
+<polyline points="125.8,169.32 72.48,162.36" fill="none" stroke="#c0335a" stroke-width="1.0"/>
+<polygon points="72.48,162.36 77.29,161.04 76.79,164.87" fill="#c0335a"/>
+<text xml:space="preserve" x="128.28" y="171.64" font-family="Roboto, sans-serif" font-size="6.6" fill="#c0335a" text-anchor="start" font-weight="400">hpos = 0, vpos = 480: blank_tgl, the new picture address is taken over; vsync low on lines 490 and 491</text>
+<text xml:space="preserve" x="318" y="199" font-family="Roboto, sans-serif" font-size="7" fill="#444" text-anchor="middle" font-weight="400">one line = 800 pixel clocks = 3 200 clocks of 100 MHz; one VGA frame = 525 lines = 1 680 000 clocks</text>
+</svg>

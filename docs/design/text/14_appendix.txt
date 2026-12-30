@@ -1,0 +1,40 @@
+# Appendix Traces {#traces}
+
+The timing diagrams come from `sim/trace_bench.cpp`, which runs `soc_bench_top` with the real firmware and writes waveforms of chosen clock ranges. Clock 0 is the first clock after power-up; the reset ends at clock 20.
+
+::table windows [44 26 30] | Clock ranges of the timing diagrams
+Diagram | Clocks | Picture
+{F:t_boot} | 35 .. 55 | before picture 0
+{F:t_fifo} | 45 444 .. 45 461 | 0, commands before the first draw
+{F:t_fetch} | 45 572 .. 45 607 | 0, first draw (sky)
+{F:t_vertex} | 45 593 .. 45 628 | 0, first two vertices
+{F:t_setup} | 48 664 .. 48 725 | 0, first triangles
+{F:t_raster} | 1 580 502 .. 1 580 533 | 0, tile (2, 5)
+{F:t_pixel} | from 1 580 541 | 0, tile (2, 5)
+{F:t_resolve} | 1 587 512 .. 1 587 585 | 0, tile (2, 5)
+{F:t_line} | from 1 702 448 | 0, a visible line
+{F:lifecycle} | 0 .. 10 200 000 | 0 to 3
+
+::code
+    make assets firmware
+    verilator --cc --exe --build --trace --public-flat-rw ... sim/soc_bench_top.v sim/trace_bench.cpp
+    trace_bench events 11500000            # begin, end, draw calls, tiles, blankings
+    trace_bench window 45400 49600 draw.vcd
+
+# Appendix A Draw Call {#example}
+
+This is the packet sequence for one building, as `gfx_light()` and `gfx_mesh()` send it. The values are examples; the third column explains them.
+
+::table example [24 26 50] | Words of one draw call
+Word | Value | Meaning
+`0x03000000` | LIGHT | five payload words follow
+`0xFFFFD81F` | -10 209 | light direction x (14 fraction bits), here not rotated
+`0x000015DF` | 5 599 | y
+`0x00002D07` | 11 527 | z
+`0x005A5474` | violet | ambient colour
+`0x0086704E` | warm | sun colour
+`0x02000000` | MATRIX | twelve payload words follow
+nine words | rotation x scale x 4 | building meshes have 64 steps per metre, a scale of 1 is 256
+three words | position | in view space, 12 fraction bits
+`0x05000000` | DRAW | material offset 0, not flat
+one word | mesh address | offset in the external memory

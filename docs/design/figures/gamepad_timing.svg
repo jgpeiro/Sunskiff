@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 77.8" width="600" height="77.8">
+<defs><pattern id="h" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-55)"><rect width="3" height="3" fill="#fff"/><line x1="0" y1="0" x2="0" y2="3" stroke="#555" stroke-width=".7"/></pattern></defs>
+<line x1="78" y1="11" x2="78" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="92.94" y1="11" x2="92.94" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="107.88" y1="11" x2="107.88" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="122.82" y1="11" x2="122.82" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="137.76" y1="11" x2="137.76" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="152.71" y1="11" x2="152.71" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="167.65" y1="11" x2="167.65" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="182.59" y1="11" x2="182.59" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="197.53" y1="11" x2="197.53" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="212.47" y1="11" x2="212.47" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="227.41" y1="11" x2="227.41" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="242.35" y1="11" x2="242.35" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="257.29" y1="11" x2="257.29" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="272.24" y1="11" x2="272.24" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="287.18" y1="11" x2="287.18" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="302.12" y1="11" x2="302.12" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="317.06" y1="11" x2="317.06" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="332" y1="11" x2="332" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="346.94" y1="11" x2="346.94" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="361.88" y1="11" x2="361.88" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="376.82" y1="11" x2="376.82" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="391.76" y1="11" x2="391.76" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="406.71" y1="11" x2="406.71" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="421.65" y1="11" x2="421.65" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="436.59" y1="11" x2="436.59" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="451.53" y1="11" x2="451.53" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="466.47" y1="11" x2="466.47" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="481.41" y1="11" x2="481.41" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="496.35" y1="11" x2="496.35" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="511.29" y1="11" x2="511.29" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="526.24" y1="11" x2="526.24" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="541.18" y1="11" x2="541.18" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="556.12" y1="11" x2="556.12" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="571.06" y1="11" x2="571.06" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<line x1="586" y1="11" x2="586" y2="74.8" stroke="#cccccc" stroke-width=".5" stroke-dasharray="1 2"/>
+<text xml:space="preserve" x="73" y="22.6" font-family="Roboto, sans-serif" font-size="7.2" fill="#2a56b0" text-anchor="end" font-weight="400">pmod_data</text>
+<polygon points="78,20 80.2,15 90.74,15 92.94,20 90.74,25 80.2,25" fill="url(#h)" stroke="#333" stroke-width=".7"/>
+<polygon points="92.94,20 95.14,15 120.62,15 122.82,20 120.62,25 95.14,25" fill="#ffffb8" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="107.88" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">B</text>
+<polygon points="122.82,20 125.02,15 150.51,15 152.71,20 150.51,25 125.02,25" fill="#ffdfb8" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="137.76" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">Y</text>
+<polygon points="152.71,20 154.91,15 180.39,15 182.59,20 180.39,25 154.91,25" fill="#b8dfff" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="167.65" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">Sel</text>
+<polygon points="182.59,20 184.79,15 210.27,15 212.47,20 210.27,25 184.79,25" fill="#b8ffff" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="197.53" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">Start</text>
+<polygon points="212.47,20 214.67,15 240.15,15 242.35,20 240.15,25 214.67,25" fill="#c8ffb8" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="227.41" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">Up</text>
+<polygon points="242.35,20 244.55,15 270.04,15 272.24,20 270.04,25 244.55,25" fill="#f3c0ff" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="257.29" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">Down</text>
+<polygon points="272.24,20 274.44,15 299.92,15 302.12,20 299.92,25 274.44,25" fill="#ffc6c6" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="287.18" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">Left</text>
+<polygon points="302.12,20 304.32,15 329.8,15 332,20 329.8,25 304.32,25" fill="#d9d4ff" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="317.06" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">Right</text>
+<polygon points="332,20 334.2,15 359.68,15 361.88,20 359.68,25 334.2,25" fill="#ffffb8" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="346.94" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">A</text>
+<polygon points="361.88,20 364.08,15 389.56,15 391.76,20 389.56,25 364.08,25" fill="#ffdfb8" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="376.82" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">X</text>
+<polygon points="391.76,20 393.96,15 419.45,15 421.65,20 419.45,25 393.96,25" fill="#b8dfff" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="406.71" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">L</text>
+<polygon points="421.65,20 423.85,15 449.33,15 451.53,20 449.33,25 423.85,25" fill="#b8ffff" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="436.59" y="22.3" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">R</text>
+<polygon points="451.53,20 453.73,15 583.8,15 586,20 583.8,25 453.73,25" fill="url(#h)" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="73" y="37.8" font-family="Roboto, sans-serif" font-size="7.2" fill="#2a56b0" text-anchor="end" font-weight="400">pmod_clk</text>
+<polyline points="78,40.2 107.88,40.2 110.08,30.2 122.82,30.2 125.02,40.2 137.76,40.2 139.96,30.2 152.71,30.2 154.91,40.2 167.65,40.2 169.85,30.2 182.59,30.2 184.79,40.2 197.53,40.2 199.73,30.2 212.47,30.2 214.67,40.2 227.41,40.2 229.61,30.2 242.35,30.2 244.55,40.2 257.29,40.2 259.49,30.2 272.24,30.2 274.44,40.2 287.18,40.2 289.38,30.2 302.12,30.2 304.32,40.2 317.06,40.2 319.26,30.2 332,30.2 334.2,40.2 346.94,40.2 349.14,30.2 361.88,30.2 364.08,40.2 376.82,40.2 379.02,30.2 391.76,30.2 393.96,40.2 406.71,40.2 408.91,30.2 421.65,30.2 423.85,40.2 436.59,40.2 438.79,30.2 451.53,30.2 453.73,40.2 586,40.2" fill="none" stroke="#111" stroke-width=".9" stroke-linejoin="round"/>
+<text xml:space="preserve" x="73" y="53" font-family="Roboto, sans-serif" font-size="7.2" fill="#2a56b0" text-anchor="end" font-weight="400">pmod_latch</text>
+<polyline points="78,55.4 496.35,55.4 498.55,45.4 526.24,45.4 528.44,55.4 586,55.4" fill="none" stroke="#111" stroke-width=".9" stroke-linejoin="round"/>
+<text xml:space="preserve" x="73" y="68.2" font-family="Roboto, sans-serif" font-size="7.2" fill="#2a56b0" text-anchor="end" font-weight="400">data_reg</text>
+<polygon points="78,65.6 80.2,60.599999999999994 509.09,60.599999999999994 511.29,65.6 509.09,70.6 80.2,70.6" fill="#ffffb8" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="294.65" y="67.9" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">old value</text>
+<polygon points="511.29,65.6 513.49,60.599999999999994 583.8,60.599999999999994 586,65.6 583.8,70.6 513.49,70.6" fill="#ffdfb8" stroke="#333" stroke-width=".7"/>
+<text xml:space="preserve" x="548.65" y="67.9" font-family="'Roboto Condensed', Roboto, sans-serif" font-size="6.6" fill="#222" text-anchor="middle" font-weight="400">12 buttons</text>
+</svg>

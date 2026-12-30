@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 118" width="600" height="118">
+<rect width="600" height="118" fill="#f6f6f6"/>
+<line x1="62" y1="16" x2="62" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="62" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+0 k</text>
+<line x1="120.17" y1="16" x2="120.17" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="120.17" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+5 k</text>
+<line x1="178.34" y1="16" x2="178.34" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="178.34" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+10 k</text>
+<line x1="236.51" y1="16" x2="236.51" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="236.51" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+15 k</text>
+<line x1="294.68" y1="16" x2="294.68" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="294.68" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+20 k</text>
+<line x1="352.84" y1="16" x2="352.84" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="352.84" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+25 k</text>
+<line x1="411.01" y1="16" x2="411.01" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="411.01" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+30 k</text>
+<line x1="469.18" y1="16" x2="469.18" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="469.18" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+35 k</text>
+<line x1="527.35" y1="16" x2="527.35" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="527.35" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+40 k</text>
+<line x1="585.52" y1="16" x2="585.52" y2="86" stroke="#ccc" stroke-width=".6"/>
+<text xml:space="preserve" x="585.52" y="12" font-family="Roboto, sans-serif" font-size="6.2" fill="#888" text-anchor="middle" font-weight="400">+45 k</text>
+<text xml:space="preserve" x="56" y="37" font-family="Roboto, sans-serif" font-size="7.2" fill="#333333" text-anchor="end" font-weight="400">bank 0</text>
+<text xml:space="preserve" x="56" y="67" font-family="Roboto, sans-serif" font-size="7.2" fill="#333333" text-anchor="end" font-weight="400">bank 1</text>
+<rect x="62" y="24" width="11.98" height="20" fill="#f9d9a8"/><rect x="73.98" y="24" width="51.54" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="99.75" y="37" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">0,0</text>
+<rect x="125.52" y="24" width="13.91" height="20" fill="#7fa3d6"/>
+<rect x="125.54" y="54" width="11.98" height="20" fill="#f9d9a8"/><rect x="137.53" y="54" width="51.93" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="163.49" y="67" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">1,0</text>
+<rect x="189.46" y="54" width="15.41" height="20" fill="#7fa3d6"/>
+<rect x="189.48" y="24" width="11.98" height="20" fill="#f9d9a8"/><rect x="201.47" y="24" width="55.68" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="229.31" y="37" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">2,0</text>
+<rect x="257.15" y="24" width="13.41" height="20" fill="#7fa3d6"/>
+<rect x="257.17" y="54" width="11.98" height="20" fill="#f9d9a8"/><rect x="269.15" y="54" width="60.24" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="299.27" y="67" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">3,0</text>
+<rect x="329.39" y="54" width="13.41" height="20" fill="#7fa3d6"/>
+<rect x="329.41" y="24" width="11.98" height="20" fill="#f9d9a8"/><rect x="341.4" y="24" width="48.27" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="365.53" y="37" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">4,0</text>
+<rect x="389.67" y="24" width="13.41" height="20" fill="#7fa3d6"/>
+<rect x="389.69" y="54" width="11.98" height="20" fill="#f9d9a8"/><rect x="401.67" y="54" width="37.22" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="420.28" y="67" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">5,0</text>
+<rect x="438.89" y="54" width="13.41" height="20" fill="#7fa3d6"/>
+<rect x="438.91" y="24" width="11.98" height="20" fill="#f9d9a8"/><rect x="450.89" y="24" width="55.92" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="478.86" y="37" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">6,0</text>
+<rect x="506.82" y="24" width="13.41" height="20" fill="#7fa3d6"/>
+<rect x="506.84" y="54" width="11.98" height="20" fill="#f9d9a8"/><rect x="518.82" y="54" width="40.93" height="20" fill="#dc8b40" fill-opacity=".75"/>
+<text xml:space="preserve" x="539.29" y="67" font-family="Roboto, sans-serif" font-size="6.6" fill="#fff" text-anchor="middle" font-weight="700">7,0</text>
+<rect x="559.75" y="54" width="14.54" height="20" fill="#7fa3d6"/>
+<rect x="62" y="96" width="9" height="9" rx="0" fill="#f9d9a8" stroke="none" stroke-width="0.8"/>
+<text xml:space="preserve" x="75" y="104" font-family="Roboto, sans-serif" font-size="7" fill="#333333" text-anchor="start" font-weight="400">clear with the sky</text>
+<rect x="168" y="96" width="9" height="9" rx="0" fill="#dc8b40" stroke="none" stroke-width="0.8"/>
+<text xml:space="preserve" x="181" y="104" font-family="Roboto, sans-serif" font-size="7" fill="#333333" text-anchor="start" font-weight="400">draw triangles (tile x, y)</text>
+<rect x="306" y="96" width="9" height="9" rx="0" fill="#7fa3d6" stroke="none" stroke-width="0.8"/>
+<text xml:space="preserve" x="319" y="104" font-family="Roboto, sans-serif" font-size="7" fill="#333333" text-anchor="start" font-weight="400">resolve: filter and write out</text>
+<text xml:space="preserve" x="590" y="104" font-family="Roboto, sans-serif" font-size="6.6" fill="#666" text-anchor="end" font-weight="400" font-style="italic">clocks after END</text>
+</svg>

@@ -1,0 +1,42 @@
+# Verification {#verification}
+
+The GPU has an exact specification in the form of the C model. The most important test therefore needs no tolerance: the picture in memory must be equal, bit for bit.
+
+::fig verification | Comparison of the GPU with the model, and the test of the complete console
+
+## Test benches
+
+::table benches [22 54 24] | Test benches and results
+Bench | What | Result
+`test_game.c` | fixed-point functions, circuit without jumps, ship model, three complete races, repeatability | 89 373 checks, 0 failed
+`tb_div.v` | divider against Verilog division, with corner values | 4 000 cases passed
+`tb_project.v` | projection against 64-bit arithmetic | 3 000 points passed
+`tb_bus.v` | interconnect, bridge, arbiter and memory model under mixed load | 1 500 accesses, 750 burst groups passed
+`tb_io.v` | every button, unplugged gamepad; every pixel of a VGA frame, sync lengths | 307 200 pixels passed
+`gpu_bench.cpp`, race | GPU against the model: 20 pictures spread over a race | 0 pixels differ
+`gpu_bench.cpp`, random | the same with 40 pictures of random triangles, all flags, full lists | 0 pixels differ
+`soc_bench.cpp check` | complete console in demo mode against the model, pins against memory | 40 pictures, 77 VGA frames, 0 differ
+`soc_bench.cpp race` | complete console with gamepad signals | 520 pictures (17 s), 1 037 VGA frames, 0 differ
+
+`make test` runs the unit tests, `make gpu` the comparison, `make soc` the console.
+
+### The test driver
+
+`driver.h` plays the game with on/off buttons. It sees what a player can see: position on the road, heading, the next bend. In the unit test it finishes second; a driver who never steers finishes last. This shows that the game can be won and lost with a gamepad.
+
+### Pictures from the pins
+
+::fig vga [images/vga1.png, images/vga2.png, images/vga3.png, images/vga4.png] | Frames captured at the VGA pins of the simulated console during a race with gamepad signals
+
+## What the tests found
+
+::table bugs [22 40 38] | Problems found during development
+Found by | Problem | Solution
+first pictures | panels of the display missing: size beyond the 18-bit matrix | larger base mesh
+statistics | the city did not fit into the triangle memory | shorter view distances, simple road far away
+comparison with the model | tiles showed parts of their neighbour | read address follows the owner of the bank
+clock counters | half of the tile time in empty blocks | jumps of 4 and 8 blocks, early end of a row
+looking at the VGA capture | lower 70 lines wrong: 19-bit line address | 20 bits; the bench now compares the pins as well
+unit test | short vectors lost precision | scale up before the square root
+random triangles | the model kept 32 bits where the format has 16 | model follows the format
+random triangles | the bench used an old object file | always link again

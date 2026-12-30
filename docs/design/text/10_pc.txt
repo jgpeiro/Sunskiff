@@ -1,0 +1,10 @@
+# PC and Browser Versions
+
+Because the game only knows `hal.h`, it can run without the console. The GPU is then replaced by `gpu_model.c`, which reads the same command words and writes the same pixels.
+
+- **PC** (`make host`): runs the game without a window, saves pictures, prints statistics and writes command logs for the test benches
+- **Browser** (`make web`): the game and the model compiled to WebAssembly (55 KB) with a page for keyboard, gamepad and touch. In the test environment a picture took about 20 ms, so the game keeps its 30 pictures per second
+
+::fig browser [images/browser.png, 88%] | The browser version
+
+The model does not sort into tiles; it draws every triangle at once. The result is the same, because each tile keeps the drawing order and no operation looks beyond its own sample. It also solves the edge equations for whole rows instead of testing each sample, which made it 2.5 times faster without changing a pixel.

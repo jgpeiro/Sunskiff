@@ -1,0 +1,61 @@
+# Introduction {#intro}
+
+Sunskiff is a racing game for one player: three laps of the Cala Sorrel circuit, a road above a coastal city at golden hour, against five rivals. The ships are twin-hull skiffs that hover over the road. Everything on the screen is drawn from flat-coloured triangles, in real time, by hardware that was designed for this game.
+
+The project contains the whole chain. Python scripts model the skiffs, the city and the circuit and export them as meshes. Firmware in C runs the race: physics, rivals, camera and display. A graphics unit of 14 Verilog modules transforms, lights, clips and draws up to 8 192 triangles per picture with four samples per pixel. A C model of that unit, identical bit for bit, makes the same game run on a PC and in a browser, and serves as the reference for the tests.
+
+::fig final [images/final.png, 80%] | A picture of a race as the GPU draws it
+
+Key features:
+
+- **Complete console**: PicoRV32 with 128 KB of tightly coupled memory, an AXI4-Lite control bus with five slaves and a 64-bit AXI4 port to the external memory
+- **Tile-based 3D GPU**: geometry in hardware from mesh fetch to clipping, 300 tiles with depth and colour on chip, four samples per clock
+- **Picture quality**: four samples per pixel, 24-bit depth and colour inside the tiles, fog per sample, alpha and additive blending, ordered dithering
+- **Own content**: 253 meshes with 21 344 triangles, six ship liveries, 88 buildings, a circuit of 2.9 km that crosses over itself
+- **Game**: ship physics with drift, air brakes and turbo, five computer pilots, standings, lap times, a demo mode that plays by itself
+- **Verified against a model**: every pixel of 60 pictures compared between the RTL and the C model, and the complete console checked at its VGA pins
+
+## The name
+
+{F:name} explains the name of the game.
+
+::fig name | Where the name Sunskiff comes from
+
+## Summary
+
+::table glance [22 78] | The console and the game at a glance
+ | Sunskiff
+Processor | PicoRV32, RV32IM with fast multiplier, divider and barrel shifter, 100 MHz, no interrupts
+Memories | 128 KB firmware memory without wait states; external memory (DDR) for meshes, two pictures and light trails, about 1.6 MB used within 4 MB
+GPU geometry | 28 clocks per projected vertex, 50 clocks per triangle that is stored, 6 or less for one that is rejected
+GPU tiles | 32 x 32 pixels = 64 x 64 samples, two banks that take turns, 4 samples per clock
+Capacity | 8 192 triangles and 32 768 tile list entries per picture; the race needs up to 7 456 and 16 557
+Speed | 2.1 M clocks per picture on average, 2.6 M at most, budget 3.36 M
+Video | 640 x 480, 60 Hz, RGB565 pictures, 8-bit outputs and a dithered 2-bit VGA Pmod
+Input | gamepad Pmod: steering, thrust, turbo, two air brakes, start
+Size (Artix-7) | 12 200 LUT, 9 200 flip-flops, 137 DSP, 187 block RAMs
+Firmware | 41 KB of 128 KB
+Game | 3 laps of 2 909 m, 6 ships, about 25 s per lap
+
+## The system {#system}
+
+{F:system} shows the console. The processor reads its program from the firmware memory and controls everything else through one AXI4-Lite bus. It writes drawing commands into a FIFO of the GPU; the GPU fetches the meshes from the external memory, draws the picture tile by tile and writes finished pixels back. The video output reads the picture that is on display, one line ahead of the beam. The three memory users share one 64-bit port.
+
+::fig system | The Sunskiff console: processor, GPU, peripherals and memory. Everything runs at 100 MHz except the beam side of the video output
+
+## The source tree
+
+::table tree [24 76] | What is where in the repository
+Directory | Contents
+`rtl/gpu/` | the graphics unit, 14 modules: `gpu_top.v`, `gpu_cmd.v`, `gpu_mesh_fetch.v`, `gpu_vertex.v`, `gpu_project.v`, `gpu_primitive.v`, `gpu_setup.v`, `gpu_div.v`, `gpu_binner.v`, `gpu_raster.v`, `gpu_sky.v`, `gpu_pixel.v`, `gpu_tilebuf.v`, `gpu_resolve.v`
+`rtl/cpu/`, `rtl/bus/` | processor with its memory; interconnect, register front end, bridge, memory arbiter
+`rtl/video/`, `rtl/io/`, `rtl/mem/`, `rtl/top/` | video output; gamepad and system registers; memory model for simulation; `soc_top.v`
+`sw/game/` | the game: `game.c`, `race.c`, `track.c`, `camera.c`, `scene.c`, `hud.c`, `gfx.c`, `fixmath.c`, generated `assets.h` and `assets_data.c`
+`sw/platform/` | hardware layers for the console and the PC, start-up code, linker script, test driver
+`sw/model/` | `gpu_model.c`: the bit-exact reference model of the GPU
+`tools/` | modelling library, models, circuit, colours, exporter, picture tools
+`sim/` | test benches: GPU comparison, complete console, traces, unit tests
+`web/` | browser version
+`assets/` | memory image for `$readmemh`, the same as a binary, the world as OBJ file
+`docs/` | requirements, architecture, test report and this document with its sources
+`third_party/` | PicoRV32, `hvsync_generator`, gamepad driver, unchanged

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 236" width="600" height="236">
+<rect width="600" height="236" fill="#f6f6f6"/>
+<rect x="12" y="12" width="330" height="212" rx="4" fill="#dcf0dc" fill-opacity=".38" stroke="#63aa70" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="18" y="22.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#63aa70" text-anchor="start" font-weight="700">clk 100 MHz: CPU, GPU, buses, memory port</text>
+<rect x="362" y="12" width="226" height="212" rx="4" fill="#fce3c9" fill-opacity=".38" stroke="#dc8b40" stroke-width=".9" stroke-dasharray="4 2.5"/>
+<text xml:space="preserve" x="582" y="22.5" font-family="Roboto, sans-serif" font-size="7.6" fill="#dc8b40" text-anchor="end" font-weight="700">clk_pix 25 MHz: beam</text>
+<rect x="24" y="34" width="118" height="40" rx="2" fill="#dcf0dc" stroke="#63aa70" stroke-width="0.8"/>
+<text xml:space="preserve" x="83" y="47.61" font-family="Roboto, sans-serif" font-size="7.8" fill="#1f5a2b" text-anchor="middle" font-weight="700">fb_next, fb_now</text>
+<text xml:space="preserve" x="83" y="56.79" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">picture address, taken</text>
+<text xml:space="preserve" x="83" y="65.24" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">over at blanking</text>
+<rect x="24" y="100" width="118" height="40" rx="2" fill="#dbe5f4" stroke="#6f90c4" stroke-width="0.8"/>
+<text xml:space="preserve" x="83" y="117.83" font-family="Roboto, sans-serif" font-size="7.8" fill="#1f3d6b" text-anchor="middle" font-weight="700">line fetch</text>
+<text xml:space="preserve" x="83" y="127.02" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">10 bursts of 16 beats</text>
+<rect x="286" y="92" width="132" height="56" rx="2" fill="#e5dff2" stroke="#8f7bbd" stroke-width="0.8"/>
+<text xml:space="preserve" x="352" y="109.53" font-family="Roboto, sans-serif" font-size="8.2" fill="#3c2b66" text-anchor="middle" font-weight="700">line buffer</text>
+<text xml:space="preserve" x="352" y="118.77" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">512 x 64 bit, dual clock</text>
+<text xml:space="preserve" x="352" y="127.22" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">written with clk,</text>
+<text xml:space="preserve" x="352" y="135.66" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">read with clk_pix</text>
+<rect x="462" y="34" width="112" height="46" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="518" y="50.35" font-family="Roboto, sans-serif" font-size="7.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">hvsync_generator</text>
+<text xml:space="preserve" x="518" y="59.73" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">hpos 0 .. 799</text>
+<text xml:space="preserve" x="518" y="68.45" font-family="Roboto, sans-serif" font-size="6.6" fill="#444" text-anchor="middle" font-weight="400">vpos 0 .. 524</text>
+<rect x="462" y="98" width="112" height="44" rx="2" fill="#fce3c9" stroke="#dc8b40" stroke-width="0.8"/>
+<text xml:space="preserve" x="518" y="117.83" font-family="Roboto, sans-serif" font-size="7.8" fill="#6e3b0c" text-anchor="middle" font-weight="700">pixel output</text>
+<text xml:space="preserve" x="518" y="127.02" font-family="Roboto, sans-serif" font-size="6.4" fill="#444" text-anchor="middle" font-weight="400">RGB 888, dithered 2-bit</text>
+<polyline points="142,120 286,120" fill="none" stroke="#4a6fa5" stroke-width="1.0"/>
+<polygon points="286,120 281.4,121.93 281.4,118.07" fill="#4a6fa5"/>
+<text xml:space="preserve" x="214" y="116" font-family="Roboto, sans-serif" font-size="6.6" fill="#4a6fa5" text-anchor="middle" font-weight="400">half want[0]</text>
+<polyline points="418,120 462,120" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="462,120 457.4,121.93 457.4,118.07" fill="#dc8b40"/>
+<text xml:space="preserve" x="440" y="116" font-family="Roboto, sans-serif" font-size="6.6" fill="#dc8b40" text-anchor="middle" font-weight="400">half vpos[0]</text>
+<text xml:space="preserve" x="150" y="174.5" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="end" font-weight="400">line_go (edge)</text>
+<text xml:space="preserve" x="462" y="174.5" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="start" font-weight="400">line_tgl</text>
+<polyline points="458,172 248,172" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="248,172 252.6,170.07 252.6,173.93" fill="#333333"/>
+<polyline points="212,172 154,172" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="154,172 158.6,170.07 158.6,173.93" fill="#333333"/>
+<rect x="213" y="167" width="10" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="0.8"/>
+<rect x="225" y="167" width="10" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="0.8"/>
+<rect x="237" y="167" width="10" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="0.8"/>
+<text xml:space="preserve" x="230" y="185" font-family="Roboto, sans-serif" font-size="6" fill="#666" text-anchor="middle" font-weight="400">ls[2:0]</text>
+<text xml:space="preserve" x="150" y="204.5" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="end" font-weight="400">blank_go (edge)</text>
+<text xml:space="preserve" x="462" y="204.5" font-family="'Roboto Mono', monospace" font-size="7" fill="#333333" text-anchor="start" font-weight="400">blank_tgl</text>
+<polyline points="458,202 248,202" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="248,202 252.6,200.07 252.6,203.93" fill="#333333"/>
+<polyline points="212,202 154,202" fill="none" stroke="#333333" stroke-width="1.0"/>
+<polygon points="154,202 158.6,200.07 158.6,203.93" fill="#333333"/>
+<rect x="213" y="197" width="10" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="0.8"/>
+<rect x="225" y="197" width="10" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="0.8"/>
+<rect x="237" y="197" width="10" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="0.8"/>
+<text xml:space="preserve" x="230" y="215" font-family="Roboto, sans-serif" font-size="6" fill="#666" text-anchor="middle" font-weight="400">bs[2:0]</text>
+<polyline points="518,80 518,98" fill="none" stroke="#dc8b40" stroke-width="1.0"/>
+<polygon points="518,98 516.07,93.4 519.93,93.4" fill="#dc8b40"/>
+<text xml:space="preserve" x="462" y="157" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="start" font-weight="400">want[8:0]: stable long before</text>
+<text xml:space="preserve" x="462" y="165" font-family="Roboto, sans-serif" font-size="6.4" fill="#666" text-anchor="start" font-weight="400">line_tgl has crossed</text>
+</svg>
